@@ -27,6 +27,7 @@ INK_MUTED = (68, 82, 94)
 INK_SOFT = (107, 122, 135)
 EMBER_400 = (255, 144, 64)
 EMBER_500 = (245, 115, 24)
+EMBER_600 = (210, 90, 9)
 EMBER_700 = (168, 69, 10)
 SIGNAL_400 = (86, 212, 245)
 LINE = (226, 232, 238)
@@ -93,8 +94,9 @@ def main():
     d = ImageDraw.Draw(img)
 
     # Brand mark: three ascending bars, matching components/Logo.js.
+    # Same three colours as the header mark — keep them in step.
     x0, y0 = 72, 70
-    for i, (bh, col) in enumerate(((16, EMBER_700), (26, EMBER_500), (36, EMBER_400))):
+    for i, (bh, col) in enumerate(((16, EMBER_600), (26, EMBER_500), (36, EMBER_400))):
         d.rounded_rectangle([x0 + i * 15, y0 + (36 - bh), x0 + i * 15 + 10, y0 + 36], radius=3, fill=col)
 
     d.text((x0 + 60, y0 + 8), BRAND, font=font(SEMI, 25), fill=INK)
