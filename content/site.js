@@ -67,7 +67,8 @@ export const site = {
     signUp: '[SIGN_UP_URL]',
     demo: '[DEMO_URL]',
     calendar: '[CALENDAR_URL]',
-    softwareSite: 'https://hellobooks.ai',
+    // The product sits on this site, so there is no separate product site.
+    softwareSite: '/accounting-software/',
     // Country pricing page. Only used when the market is not the US.
     countryPricing: null,
   },
@@ -110,7 +111,7 @@ export const site = {
   pricing: {
     bookkeepingFrom: '$399',
     bookkeepingFromLabel: '$399 per month',
-    softwarePlanName: 'HelloBooks.ai Pro',
+    softwarePlanName: 'SookhanBooks Pro',
     softwarePrice: '$99',
     softwarePriceLabel: '$99 per month',
     softwarePriceNumeric: '99',
@@ -130,9 +131,12 @@ export const site = {
 };
 
 export const software = {
-  name: 'HelloBooks.ai',
+  name: 'SookhanBooks',
   // Positioning line required by the brief.
-  positioning: `Your own accounting software, under the ${site.brand} banner, powered by HelloBooks.ai.`,
+  // The product is presented as the practice's own. The underlying platform
+  // is not named on the front end; it is covered generically in the terms and
+  // the disclaimer, which is where it legally matters.
+  positioning: `Your own accounting software, under the ${site.brand} banner.`,
   // NOTE: feature list is a PLACEHOLDER set pending confirmation.
   // Nothing here should be presented to a client as final.
   featuresConfirmed: false,
@@ -145,10 +149,10 @@ export const software = {
     { title: 'Reporting', body: 'Profit and loss, balance sheet, cash flow and the reports built on them. [CONFIRM]' },
   ],
   logo: {
-    // Brief requirement: official HelloBooks.ai logo only, never a typed wordmark.
-    path: '/brand/hellobooks-logo.svg',
+    // The product's own mark. A real logo asset, not a typed wordmark.
+    path: '/brand/sookhanbooks-logo.svg',
     present: false,
-    alt: 'HelloBooks.ai logo',
+    alt: 'SookhanBooks logo',
   },
 };
 
@@ -174,7 +178,7 @@ export const nav = {
     { label: 'Accounting and management reports', href: '/services/accounting-and-management-reports/' },
     { label: 'Financial advisory', href: '/services/financial-advisory/' },
     { label: 'Investment and wealth planning', href: '/services/investment-and-wealth-planning/' },
-    { label: 'HelloBooks.ai software', href: '/accounting-software/' },
+    { label: 'SookhanBooks software', href: '/accounting-software/' },
   ],
   footerCompany: [
     { label: 'About Navin', href: '/about/' },

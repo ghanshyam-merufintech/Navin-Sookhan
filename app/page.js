@@ -76,7 +76,7 @@ export default function HomePage() {
         </div>
         <div className="mt-8">
           <Link href="/accounting-software/" className="link-inline">
-            Your own accounting software, powered by HelloBooks.ai
+            SookhanBooks: your own accounting software
             <span aria-hidden="true"> →</span>
           </Link>
         </div>

@@ -43,7 +43,7 @@ with **USD** pricing and US English. The phone number on the existing site,
 
 These cannot both be right, and the answer changes real things:
 
-- **Currency.** The brief's own rule says non-US markets show local currency only, never USD, with a struck-through standard price and a link to the country pricing page on hellobooks.ai. Right now the site shows $399 and $99 in USD throughout.
+- **Currency.** The brief's own rule says non-US markets show local currency only, never USD, with a struck-through standard price and a link to a country pricing page. Right now the site shows $399 and $99 in USD throughout.
 - **Spelling.** Trinidad and Tobago uses British spelling. I converted the copy to US forms, and `npm run check` now fails on British ones. One line in that script reverses it.
 - **Sales tax.** The bookkeeping page says "sales tax". In Trinidad and Tobago it is VAT.
 - **Legal pages.** The privacy policy is drafted around US state privacy laws (California, Colorado, Connecticut, Virginia). If the practice is in Trinidad and Tobago, it is the Data Protection Act that applies, and that section needs rewriting rather than editing.
@@ -103,7 +103,7 @@ hero eyebrow, the About standfirst, the Organization schema and the OG image alt
 6. **Form endpoint.** `FORM_ENDPOINT` in `components/ContactForm.js` is `null`. The form validates fully but refuses to submit and says so, rather than silently losing enquiries. Decide where submissions go (a form service, a serverless function, or straight into your CRM) and whether an auto-reply goes out.
 7. **Legal entity name** and entity type, state of formation, registration number.
 8. **Three legal pages need an attorney.** They are scaffolds, not legal documents. Flagged in detail below.
-9. **HelloBooks.ai logo** — the official asset, as SVG, at `public/brand/hellobooks-logo.svg`. The brief forbids a typed wordmark, so a marked slot renders until the file exists. Also confirm you have permission to use the mark this way.
+9. **SookhanBooks logo** — a real logo asset, as SVG, at `public/brand/sookhanbooks-logo.svg`. A typed wordmark is not a substitute, so a marked slot renders until the file exists. The product now carries your own name rather than the platform's, so this mark is yours to design.
 10. **Navin's headshot** at `public/brand/naveen-sukhan.jpg`, plus a confirmed biography (see below).
 11. **Flip `site.indexable` to `true`.** The site is currently `noindex, nofollow` on every page, with robots.txt disallowing everything, so nothing here can reach a search index while it still contains placeholders and sample testimonials. This is the last thing to change, after the rest of this list is closed — not the first.
 12. **Open Graph image** — `/og/default.png`, 1200×630. Referenced by every page and not yet created. Either produce it or strip the `images` entries from `lib/seo.js`.
@@ -121,12 +121,12 @@ hero eyebrow, the About standfirst, the Organization schema and the OG image alt
 5. **"No long-term contract"** appears in the "included in every plan" list, marked. True?
 6. **Minimum engagement or onboarding fee?** Nothing on the site mentions one.
 
-### HelloBooks.ai
+### SookhanBooks
 
 7. **The feature list is a placeholder.** All six items (automated bank feeds, AI-assisted categorization, invoicing, bill management, reconciliation, reporting) came from the brief as a starting point and every one is marked `[CONFIRM]`. Confirm each, correct the descriptions, and tell me anything to add. Features that cannot be verified should be removed rather than softened.
-8. **Is HelloBooks.ai Pro genuinely the only plan?** The page and the schema both state one plan with all Pro features and no "starting from". If there is a second tier anywhere, the page is wrong.
+8. **Is SookhanBooks Pro genuinely the only plan?** The page and the schema both state one plan with all Pro features and no "starting from". If there is a second tier anywhere, the page is wrong.
 9. **Supported migration sources** — which ledgers can clients move from?
-10. **What "white-label" means in practice.** My answer says clients get the software under your banner with HelloBooks.ai as the platform. Is it a custom subdomain, your logo in the product, both, or presentational only? This answer is load-bearing for the whole positioning.
+10. **What clients actually see when they log in.** The site now presents SookhanBooks as your own product and does not name the platform underneath. That only holds up if the product itself matches: your name and mark in the interface, and ideally your own subdomain. If clients log in to a screen branded as someone else's product, the site is making a promise the software does not keep. Confirm what is actually rebranded before launch.
 11. **Service levels.** If the platform goes down, what do you commit to? The disclaimer currently says this is to be settled.
 
 ### About Navin
@@ -169,7 +169,7 @@ and in whichever state's law applies, must review all three. Specifically:
 - **Governing law and venue** (terms) — state and court, unfilled.
 - **State privacy rights** (privacy) — I have named California, Colorado, Connecticut and Virginia and described the usual rights, but the verification process, response times, appeal process and authorised-agent handling all need drafting, and which statutes apply depends on where your visitors and clients are.
 - **International data transfers** (privacy) — if any part of delivery happens outside the US, the transfer mechanism and safeguards need stating properly. See question 14.
-- **Relationship between your terms and HelloBooks.ai's** (terms, disclaimer) — you are reselling software on someone else's platform. Which terms govern what, and who carries which obligation, must be settled explicitly rather than left to inference.
+- **Relationship between your terms and the platform provider's** (terms, disclaimer) — you are supplying software that runs on someone else's platform, under your own name. Which terms govern what, and who carries which obligation, must be settled explicitly rather than left to inference. Presenting the product as yours on the front end raises this, it does not remove it: to the client, you are the provider.
 - **Professional services scope and disclaimers** — what you are and are not engaged to do, and how that interacts with the client's own tax filing responsibility.
 - **Investment disclaimer** (disclaimer) — the core wording is as supplied in the brief and should not be altered without legal input. The licensing sentence must be made factually correct. See question 15.
 - **Cookie consent** — the banner defaults to essential-only and loads nothing without opt-in, which is the privacy-preserving choice. Whether a banner is legally required for your visitor mix, and whether it needs an opt-out link in the footer for state privacy laws, is a question for the attorney.

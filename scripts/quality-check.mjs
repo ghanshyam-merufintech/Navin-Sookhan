@@ -87,7 +87,7 @@ if (!existsSync(outDir)) {
     if (h1s.length !== 1) h1Problems.push(`${rel} has ${h1s.length} H1s`);
 
     // "starting from" must never appear next to the Pro plan.
-    if (/starting from/i.test(html) && /HelloBooks\.ai Pro/.test(html)) startingFromPro.push(rel);
+    if (/starting from/i.test(html) && /SookhanBooks\.ai Pro/.test(html)) startingFromPro.push(rel);
 
     // No Sign Up CTA may point at a free trial.
     for (const m of html.matchAll(/<a[^>]*href="([^"]*)"[^>]*>([^<]*)<\/a>/g)) {

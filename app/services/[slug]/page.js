@@ -191,7 +191,7 @@ export default async function ServicePage({ params }) {
                 with all Pro features included.
               </p>
               <Link href="/accounting-software/" className="link-inline mt-4 inline-block text-[0.9375rem]">
-                HelloBooks.ai software
+                SookhanBooks software
                 <span aria-hidden="true"> →</span>
               </Link>
             </article>

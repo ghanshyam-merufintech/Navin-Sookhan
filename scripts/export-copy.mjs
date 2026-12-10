@@ -72,7 +72,7 @@ h(3, 'Sticky mobile CTA bar');
 bullets([`"Sign Up" → ${site.links.signUp}`, '"Book a Consultation" → /contact/']);
 h(3, 'Footer');
 bullets([
-  'Services: Bookkeeping; Accounting and management reports; Financial advisory; Investment and wealth planning; HelloBooks.ai software',
+  'Services: Bookkeeping; Accounting and management reports; Financial advisory; Investment and wealth planning; SookhanBooks software',
   'Practice: About Navin; How we work; Pricing; FAQ; Contact',
   'Legal: Privacy policy; Terms of service; Disclaimer',
   `Email: ${site.contact.email}`,
@@ -179,7 +179,7 @@ services.forEach((s, idx) => {
 });
 
 // Software
-h(2, '7. Accounting Software (HelloBooks.ai)');
+h(2, '7. Accounting Software (SookhanBooks)');
 meta(p.softwarePage.seo, p.softwarePage.slug);
 bullets([`H1: ${p.softwarePage.h1}`, `Positioning: ${p.softwarePage.promise}`]);
 para(p.softwarePage.intro);
@@ -194,7 +194,7 @@ bullets([
   `Primary CTA: "${p.softwarePage.plan.ctaPrimary.label}" → ${p.softwarePage.plan.ctaPrimary.href}`,
   `Secondary CTA: "${p.softwarePage.plan.ctaSecondary.label}" → ${p.softwarePage.plan.ctaSecondary.href}`,
   `Footnote: ${p.softwarePage.plan.footnote}`,
-  `Logo: official HelloBooks.ai logo only (asset not supplied; marked slot renders instead)`,
+  `Logo: official SookhanBooks logo only (asset not supplied; marked slot renders instead)`,
 ]);
 h(3, p.softwarePage.connection.heading);
 para(p.softwarePage.connection.sub);

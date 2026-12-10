@@ -9,7 +9,7 @@
 ├── /services/accounting-and-management-reports/   Accounting and monthly management reports
 ├── /services/financial-advisory/                  Financial advisory
 └── /services/investment-and-wealth-planning/      Investment and wealth planning
-/accounting-software/                              Accounting Software (HelloBooks.ai)
+/accounting-software/                              Accounting Software (SookhanBooks)
 /pricing/                                          Pricing
 /about/                                            About Navin
 /how-we-work/                                      How We Work

@@ -106,8 +106,8 @@ export const services = [
         a: 'As far back as you have records for. We scope clean-up work separately from the monthly service, quote it as a one-off, and agree a cut-off date you are current to. Clean-up usually runs alongside the first month of regular bookkeeping rather than blocking it, so you are not waiting on history before current months are handled.',
       },
       {
-        q: 'Do I have to move to HelloBooks.ai to use your bookkeeping?',
-        a: 'No. We work in the ledger you already use. HelloBooks.ai is available if you want it, and the services and software are priced separately, so taking one does not commit you to the other. If moving would genuinely make your month-end faster we will say so, and we will tell you what the migration involves before you decide.',
+        q: 'Do I have to move to SookhanBooks to use your bookkeeping?',
+        a: 'No. We work in the ledger you already use. SookhanBooks is available if you want it, and the services and software are priced separately, so taking one does not commit you to the other. If moving would genuinely make your month-end faster we will say so, and we will tell you what the migration involves before you decide.',
       },
       {
         q: 'Who is responsible if something is coded wrongly?',

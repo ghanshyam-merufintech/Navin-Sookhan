@@ -17,8 +17,8 @@ const trail = [
 ];
 
 /**
- * Brief requirement: show the official HelloBooks.ai logo only, never a typed
- * wordmark. The asset has not been supplied, so a marked slot renders instead.
+ * The product mark. A real logo asset only, never a typed wordmark. The asset
+ * has not been supplied, so a marked slot renders instead.
  */
 function SoftwareLogo() {
   if (software.logo.present) {
@@ -27,8 +27,8 @@ function SoftwareLogo() {
   }
   return (
     <ImagePlaceholder
-      label="Official HelloBooks.ai logo"
-      note="Supply the official SVG and drop it at /public/brand/hellobooks-logo.svg. Do not substitute a typed wordmark."
+      label="SookhanBooks logo"
+      note="Supply the SVG and drop it at /public/brand/sookhanbooks-logo.svg. Do not substitute a typed wordmark."
       ratio="aspect-[5/1]"
       className="max-w-xs"
     />
@@ -39,7 +39,7 @@ export default function SoftwarePage() {
   return (
     <>
       <PageHero
-        eyebrow="Accounting software"
+        eyebrow="Software"
         h1={softwarePage.h1}
         promise={softwarePage.promise}
         intro={softwarePage.intro}
@@ -49,7 +49,7 @@ export default function SoftwarePage() {
         secondaryCta={{ label: 'Book a Demo', href: site.links.demo }}
       >
         <div className="mt-8">
-          <p className="text-xs font-semibold uppercase tracking-[0.14em] text-ink-soft">Powered by</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.14em] text-ink-soft">The software</p>
           <div className="mt-3">
             <SoftwareLogo />
           </div>
@@ -77,7 +77,7 @@ export default function SoftwarePage() {
         {!software.featuresConfirmed ? (
           <Note tone="warn" heading="Not yet confirmed">
             This feature list is a placeholder supplied as a starting point. Every item must be verified against the
-            HelloBooks.ai product before launch, and anything not verified must be removed rather than softened.
+            SookhanBooks product before launch, and anything not verified must be removed rather than softened.
           </Note>
         ) : null}
       </Section>

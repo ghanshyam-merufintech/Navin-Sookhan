@@ -86,7 +86,7 @@ export const home = {
         title: site.pricing.softwarePlanName,
         price: site.pricing.softwarePrice,
         unit: 'per month',
-        body: 'One plan, with all Pro features included. Your own accounting software under our banner, powered by HelloBooks.ai.',
+        body: 'One plan, with all Pro features included. Your own accounting software, under our banner, running the same ledger our team works in.',
         cta: { label: 'Sign Up', href: site.links.signUp, primary: true },
         featured: true,
       },
@@ -180,18 +180,18 @@ export const servicesOverview = {
 export const softwarePage = {
   slug: '/accounting-software/',
   seo: {
-    title: 'HelloBooks.ai Accounting Software | Navin Sookhan',
+    title: 'SookhanBooks Accounting Software | Navin Sookhan',
     description:
-      'Your own accounting software, powered by HelloBooks.ai. One plan: HelloBooks.ai Pro at $99 per month, all Pro features included. Sign up or book a demo.',
-    keywords: ['accounting software for small business', 'white-label accounting software', 'AI accounting software'],
+      'Your own accounting software. One plan: SookhanBooks Pro at $99 per month, with all Pro features included. Sign up, or book a demo and we will show you.',
+    keywords: ['accounting software for small business', 'AI accounting software', 'bookkeeping software'],
   },
-  h1: 'Accounting software',
+  h1: 'SookhanBooks accounting software',
   promise: software.positioning,
   intro:
-    'HelloBooks.ai is AI-native finance automation for small and mid-sized businesses. It handles the mechanical work, connecting accounts, coding transactions, chasing bills and producing reports, so the time you pay for goes into judgement rather than data entry. You can run it yourself, or have our team run it for you.',
+    'SookhanBooks is AI-native finance automation for small and mid-sized businesses. It handles the mechanical work, connecting accounts, coding transactions, chasing bills and producing reports, so the time you pay for goes into judgement rather than data entry. You can run it yourself, or have our team run it for you.',
   featuresHeading: 'What is included in Pro',
   featuresNote:
-    'The feature list below is a placeholder pending confirmation from the HelloBooks.ai product team. Items marked [CONFIRM] must be verified before launch.',
+    'The feature list below is a placeholder pending confirmation from the SookhanBooks product team. Items marked [CONFIRM] must be verified before launch.',
   plan: {
     heading: 'One plan',
     name: site.pricing.softwarePlanName,
@@ -209,7 +209,7 @@ export const softwarePage = {
     points: [
       {
         title: 'The software is the ledger',
-        body: 'Bank feeds, coded transactions, bills, invoices and reconciliations all live in HelloBooks.ai. It is the single record of what happened.',
+        body: 'Bank feeds, coded transactions, bills, invoices and reconciliations all live in SookhanBooks. It is the single record of what happened.',
       },
       {
         title: 'The team runs it for you',
@@ -224,11 +224,11 @@ export const softwarePage = {
   faq: [
     {
       q: 'Can I use the software without your services?',
-      a: 'Yes. HelloBooks.ai Pro is $99 per month and stands alone, with all Pro features included. Plenty of clients run it themselves and only come to us for year-end or advisory work. The services are priced separately, so you can add bookkeeping later without changing your software plan.',
+      a: 'Yes. SookhanBooks Pro is $99 per month and stands alone, with all Pro features included. Plenty of clients run it themselves and only come to us for year-end or advisory work. The services are priced separately, so you can add bookkeeping later without changing your software plan.',
     },
     {
-      q: 'What does white-label mean here?',
-      a: 'You get the software under the Navin Sookhan & Co. banner, with HelloBooks.ai as the platform underneath. Your team logs into one place for the books, the bills and the reports, and deals with one provider for both the software and the people running it.',
+      q: 'Is SookhanBooks built by you?',
+      a: 'SookhanBooks is our product, supplied and supported by us, and it runs on infrastructure operated by a third-party platform provider. That arrangement is set out in the terms of service. What it means in practice is that you deal with one provider for both the software and the people running it.',
     },
     {
       q: 'Can I move my existing data in?',
@@ -242,7 +242,7 @@ export const pricingPage = {
   seo: {
     title: 'Pricing: Bookkeeping & Software Plans',
     description:
-      'Bookkeeping packages from $399 per month. HelloBooks.ai Pro at $99 per month with all Pro features. Advisory and management reporting quoted to scope.',
+      'Bookkeeping packages from $399 per month. SookhanBooks Pro at $99 per month with all Pro features. Advisory and management reporting quoted to scope.',
     keywords: ['bookkeeping pricing', 'accounting software pricing', 'outsourced bookkeeping cost'],
   },
   h1: 'Pricing',
@@ -323,7 +323,7 @@ export const aboutPage = {
   bio: [
     'Navin Sookhan is a Financial Consultant and Educator with over 20 years of experience in the financial industry, working with [SECTORS SERVED] on bookkeeping, accounting and financial advisory. [PRIOR EXPERIENCE: roles and context, as confirmed.]',
     'His stated mission is to empower individuals and businesses to take control of their financial future through tailored strategies, actionable insights and expert guidance. Alongside the advisory work, he teaches: financial education, coaching and training for owners and their teams. [CONFIRM: how much weight the education side should carry on this site.]',
-    'The practice brings the whole of that work under one roof. Businesses were paying three or four providers for finance work and none of them held the full picture, so the books, the monthly management report and the advisory all run off one ledger in HelloBooks.ai. Advice starts from closed numbers rather than estimates. [CONFIRM: Navin’s own wording for why he built the practice.]',
+    'The practice brings the whole of that work under one roof. Businesses were paying three or four providers for finance work and none of them held the full picture, so the books, the monthly management report and the advisory all run off one ledger in SookhanBooks. Advice starts from closed numbers rather than estimates. [CONFIRM: Navin’s own wording for why he built the practice.]',
   ],
   delivery: {
     heading: 'Where the work is done',
@@ -436,7 +436,7 @@ export const faqPage = {
   seo: {
     title: 'Bookkeeping & Software FAQ | Navin Sookhan',
     description:
-      'What bookkeeping includes, using HelloBooks.ai on its own, working with clients outside the US, getting started, data security and cancellation.',
+      'What bookkeeping includes, using SookhanBooks on its own, working with clients outside the US, getting started, data security and cancellation.',
     keywords: ['bookkeeping faq', 'outsourced bookkeeping questions', 'accounting software faq'],
   },
   h1: 'Frequently asked questions',
@@ -449,8 +449,8 @@ export const faqPage = {
     },
     {
       key: 'software-without-services',
-      q: 'Can I use HelloBooks.ai without using your services?',
-      a: 'Yes. HelloBooks.ai Pro is $99 per month with all Pro features included, and it stands on its own. Many clients run the software themselves and only engage us for year-end support or advisory work. The software and the services are priced separately, so you can add bookkeeping later without changing your software plan.',
+      q: 'Can I use SookhanBooks without using your services?',
+      a: 'Yes. SookhanBooks Pro is $99 per month with all Pro features included, and it stands on its own. Many clients run the software themselves and only engage us for year-end support or advisory work. The software and the services are priced separately, so you can add bookkeeping later without changing your software plan.',
     },
     {
       key: 'outside-market',
@@ -490,7 +490,7 @@ export const contactPage = {
   seo: {
     title: 'Contact & Book a Consultation | Navin Sookhan',
     description:
-      'Book a consultation about bookkeeping, accounting, advisory or HelloBooks.ai software, or send us the details and we will reply with a written scope.',
+      'Book a consultation about bookkeeping, accounting, advisory or SookhanBooks software, or send us the details and we will reply with a written scope.',
     keywords: ['book a consultation', 'contact bookkeeper', 'outsourced bookkeeping enquiry'],
   },
   h1: 'Book a consultation',
@@ -504,7 +504,7 @@ export const contactPage = {
       'Accounting and monthly management reports',
       'Financial advisory',
       'Investment and wealth planning',
-      'HelloBooks.ai accounting software',
+      'SookhanBooks accounting software',
       'More than one of the above',
       'Not sure yet',
     ],
@@ -640,7 +640,7 @@ export const legalPages = {
     sections: [
       {
         h: 'These terms',
-        body: 'These terms govern your use of this website. Services are provided under a separate written engagement letter, which takes precedence over these terms where the two conflict. The software subscription is governed by [CONFIRM: HelloBooks.ai terms, and how they interact with these].',
+        body: 'These terms govern your use of this website. Services are provided under a separate written engagement letter, which takes precedence over these terms where the two conflict. The software subscription is governed by [CONFIRM: SookhanBooks terms, and how they interact with these].',
       },
       {
         h: 'Who we are',
