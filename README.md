@@ -33,7 +33,7 @@ gh api -X PUT repos/ghanshyam-merufintech/Navin-Sookhan/branches/main/protection
   -H "Accept: application/vnd.github+json" --input - <<'JSON'
 {
   "required_status_checks": null,
-  "enforce_admins": false,
+  "enforce_admins": true,
   "required_pull_request_reviews": {
     "required_approving_review_count": 0,
     "require_code_owner_reviews": false,
@@ -51,11 +51,25 @@ What it does: a PR is required for every change to `main`, you can merge your
 own without a second approver, and force-pushes and branch deletion are
 refused.
 
-**`enforce_admins` is `false`, so repository admins are exempt.** You are an
-admin, so you can still push straight to `main`; the rule stops everyone else.
-Set it to `true` if you want the rule to apply to you as well — then even you
-have to go through a PR, which is the point of the rule if you are the only
-person with write access.
+`enforce_admins` is `true`, so the rule applies to repository admins as well.
+There is no bypass: a direct `git push origin main` is refused even for the
+owner account, with `Changes must be made through a pull request.` That is
+deliberate. `main` deploys straight to production, so every change to the live
+site goes through a PR and gets a Vercel preview build first.
+
+The practical consequence: there is no such thing as a quick hotfix straight to
+`main` any more. A fix is branch, push, `gh pr create --fill`, merge. If you
+ever need to bypass it in a genuine emergency, an admin can turn
+`enforce_admins` off, push, and turn it back on:
+
+```bash
+gh api -X DELETE repos/ghanshyam-merufintech/Navin-Sookhan/branches/main/protection/enforce_admins
+# ... push ...
+gh api -X POST repos/ghanshyam-merufintech/Navin-Sookhan/branches/main/protection/enforce_admins
+```
+
+Prefer the PR. The preview build is the only thing standing between a typo and
+the live site.
 
 Note that this repository is **public**. The site itself is held out of search
 until launch, but anything committed here is readable by anyone.
