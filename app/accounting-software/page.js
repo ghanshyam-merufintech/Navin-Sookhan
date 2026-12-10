@@ -159,7 +159,7 @@ export default function SoftwarePage() {
             <ul className="mt-4 grid gap-2.5 sm:grid-cols-2">
               {capabilities.map((f) => (
                 <li key={f.id} className="flex gap-2.5">
-                  <CheckIcon className="mt-0.5 text-ember-600" />
+                  <CheckIcon className="mt-0.5 text-leaf-700" />
                   <span className="text-[0.9375rem] text-ink">
                     <Txt>{f.label}</Txt>
                   </span>
