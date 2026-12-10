@@ -25,21 +25,51 @@ gh pr create --fill
 ```
 
 `.github/CODEOWNERS` assigns the review. It does not by itself refuse a direct
-push: that needs a branch protection rule on `main`, which an admin sets once:
+push: that needs a branch protection rule on `main`. **This rule is applied**
+(10 December 2026). To re-apply or change it, an admin runs:
 
 ```bash
 gh api -X PUT repos/ghanshyam-merufintech/Navin-Sookhan/branches/main/protection \
-  -H "Accept: application/vnd.github+json" \
-  -f "required_pull_request_reviews[required_approving_review_count]=0" \
-  -F "required_pull_request_reviews[require_code_owner_reviews]=false" \
-  -F "enforce_admins=false" \
-  -F "required_status_checks=null" \
-  -F "restrictions=null"
+  -H "Accept: application/vnd.github+json" --input - <<'JSON'
+{
+  "required_status_checks": null,
+  "enforce_admins": true,
+  "required_pull_request_reviews": {
+    "required_approving_review_count": 0,
+    "require_code_owner_reviews": false,
+    "dismiss_stale_reviews": false
+  },
+  "restrictions": null
+}
+JSON
 ```
 
-That requires a PR for every change to `main` while still letting you merge
-your own. Raise `required_approving_review_count` or set `enforce_admins=true`
-if you want it stricter.
+The payload has to go in as JSON. `-f` sends every value as a string and the
+API rejects `required_approving_review_count` unless it is a real integer.
+
+What it does: a PR is required for every change to `main`, you can merge your
+own without a second approver, and force-pushes and branch deletion are
+refused.
+
+`enforce_admins` is `true`, so the rule applies to repository admins as well.
+There is no bypass: a direct `git push origin main` is refused even for the
+owner account, with `Changes must be made through a pull request.` That is
+deliberate. `main` deploys straight to production, so every change to the live
+site goes through a PR and gets a Vercel preview build first.
+
+The practical consequence: there is no such thing as a quick hotfix straight to
+`main` any more. A fix is branch, push, `gh pr create --fill`, merge. If you
+ever need to bypass it in a genuine emergency, an admin can turn
+`enforce_admins` off, push, and turn it back on:
+
+```bash
+gh api -X DELETE repos/ghanshyam-merufintech/Navin-Sookhan/branches/main/protection/enforce_admins
+# ... push ...
+gh api -X POST repos/ghanshyam-merufintech/Navin-Sookhan/branches/main/protection/enforce_admins
+```
+
+Prefer the PR. The preview build is the only thing standing between a typo and
+the live site.
 
 Note that this repository is **public**. The site itself is held out of search
 until launch, but anything committed here is readable by anyone.
