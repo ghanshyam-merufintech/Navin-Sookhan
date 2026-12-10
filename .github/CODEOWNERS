@@ -1,0 +1,7 @@
+# Every change to this repository needs the owner's review.
+#
+# This file only assigns reviewers. It does not by itself stop a direct push
+# to main: that requires the branch protection rule described in README.md
+# under "Working on this repo". Both are needed.
+
+* @ghanshyam-merufintech

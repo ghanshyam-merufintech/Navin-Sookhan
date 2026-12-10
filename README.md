@@ -10,6 +10,40 @@ Next.js 15 (App Router) + Tailwind CSS 3.4, exported as a fully static site.
 > so every page sends `noindex, nofollow` and robots.txt disallows the whole site.
 > Set it to `true` at launch — that one flag is the only change needed.
 
+## Working on this repo
+
+Every change goes through a branch and a pull request. Pushing to `main`
+deploys the site live on Vercel, so a direct commit ships with no review and no
+preview; a PR gets its own Vercel preview URL to look at first.
+
+```bash
+git checkout -b short-descriptive-branch-name
+# ...make the change...
+npm run build && npm run check   # both must pass before you open the PR
+git push -u origin short-descriptive-branch-name
+gh pr create --fill
+```
+
+`.github/CODEOWNERS` assigns the review. It does not by itself refuse a direct
+push: that needs a branch protection rule on `main`, which an admin sets once:
+
+```bash
+gh api -X PUT repos/ghanshyam-merufintech/Navin-Sookhan/branches/main/protection \
+  -H "Accept: application/vnd.github+json" \
+  -f "required_pull_request_reviews[required_approving_review_count]=0" \
+  -F "required_pull_request_reviews[require_code_owner_reviews]=false" \
+  -F "enforce_admins=false" \
+  -F "required_status_checks=null" \
+  -F "restrictions=null"
+```
+
+That requires a PR for every change to `main` while still letting you merge
+your own. Raise `required_approving_review_count` or set `enforce_admins=true`
+if you want it stricter.
+
+Note that this repository is **public**. The site itself is held out of search
+until launch, but anything committed here is readable by anyone.
+
 ## Commands
 
 ```
