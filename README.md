@@ -6,6 +6,10 @@ Next.js 15 (App Router) + Tailwind CSS 3.4, exported as a fully static site.
 **Start here:** [docs/assumptions-and-open-questions.md](docs/assumptions-and-open-questions.md)
 — the site builds clean but cannot launch until the blockers in that file are answered.
 
+> **Not indexable.** `site.indexable` in [content/site.js](content/site.js) is `false`,
+> so every page sends `noindex, nofollow` and robots.txt disallows the whole site.
+> Set it to `true` at launch — that one flag is the only change needed.
+
 ## Commands
 
 ```

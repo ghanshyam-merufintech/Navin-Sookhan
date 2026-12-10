@@ -18,6 +18,11 @@ export const metadata = {
   authors: [{ name: site.principal }],
   formatDetection: { telephone: true, address: false, email: false },
   alternates: { canonical: abs('/') },
+  // Site-wide default, so any route that does not go through pageMeta()
+  // is still covered by the launch switch.
+  robots: site.indexable
+    ? { index: true, follow: true }
+    : { index: false, follow: false, nocache: true, googleBot: { index: false, follow: false, noimageindex: true } },
 };
 
 export const viewport = {

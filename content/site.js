@@ -24,6 +24,19 @@ export const site = {
   locale: 'en-US',
   spelling: 'US English',
 
+  // ---------------------------------------------------------------------
+  // SEARCH ENGINE INDEXING — THE LAUNCH SWITCH
+  //
+  // false: every page sends `noindex, nofollow`, robots.txt disallows the
+  // whole site, and sitemap.xml is not advertised. This is correct while the
+  // site still carries placeholders, sample testimonials and unreviewed legal
+  // pages — none of that should be in a search index under Navin's name.
+  //
+  // Set to true at launch, once the blockers in
+  // docs/assumptions-and-open-questions.md are closed. Nothing else to change.
+  // ---------------------------------------------------------------------
+  indexable: false,
+
   // Canonical base URL. Swap before launch; used by canonical tags,
   // sitemap.xml, robots.txt and every JSON-LD @id.
   baseUrl: 'https://[DOMAIN].com',

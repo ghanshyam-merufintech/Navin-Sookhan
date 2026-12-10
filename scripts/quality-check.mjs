@@ -110,7 +110,23 @@ if (!existsSync(outDir)) {
   check(existsSync(join(outDir, 'robots.txt')), 'robots.txt generated');
 
   const robots = existsSync(join(outDir, 'robots.txt')) ? readFileSync(join(outDir, 'robots.txt'), 'utf8') : '';
-  check(/Disallow: \/contact\/thank-you\//.test(robots), 'robots.txt excludes the thank-you page');
+
+  if (site.indexable) {
+    check(/Disallow: \/contact\/thank-you\//.test(robots), 'robots.txt excludes the thank-you page');
+    const missingNoindex = htmlFiles.filter((f) => {
+      const rel = relative(outDir, f);
+      const isPrivate = rel.includes('thank-you') || rel.startsWith('404');
+      return isPrivate && !/name="robots"[^>]*noindex/.test(readFileSync(f, 'utf8'));
+    });
+    check(missingNoindex.length === 0, 'Thank-you and 404 pages are noindex', missingNoindex.join(', '));
+  } else {
+    // Pre-launch: the whole site must be held out of search.
+    check(/User-Agent: \*/i.test(robots) && /Disallow: \/\s*$/m.test(robots), 'robots.txt disallows the whole site');
+    check(!/Sitemap:/i.test(robots), 'robots.txt advertises no sitemap while unindexed');
+    const indexable = htmlFiles.filter((f) => !/name="robots"[^>]*noindex/.test(readFileSync(f, 'utf8')));
+    check(indexable.length === 0, 'Every page sends noindex', indexable.map((f) => relative(outDir, f)).join(', '));
+    warn.push('site.indexable is false: the site is held out of search entirely. Flip it in content/site.js at launch.');
+  }
 
   // Count unresolved placeholders in the rendered output.
   let placeholders = new Set();

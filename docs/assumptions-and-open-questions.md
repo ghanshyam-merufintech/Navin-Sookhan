@@ -105,7 +105,8 @@ hero eyebrow, the About standfirst, the Organization schema and the OG image alt
 8. **Three legal pages need an attorney.** They are scaffolds, not legal documents. Flagged in detail below.
 9. **HelloBooks.ai logo** — the official asset, as SVG, at `public/brand/hellobooks-logo.svg`. The brief forbids a typed wordmark, so a marked slot renders until the file exists. Also confirm you have permission to use the mark this way.
 10. **Navin's headshot** at `public/brand/naveen-sukhan.jpg`, plus a confirmed biography (see below).
-11. **Open Graph image** — `/og/default.png`, 1200×630. Referenced by every page and not yet created. Either produce it or strip the `images` entries from `lib/seo.js`.
+11. **Flip `site.indexable` to `true`.** The site is currently `noindex, nofollow` on every page, with robots.txt disallowing everything, so nothing here can reach a search index while it still contains placeholders and sample testimonials. This is the last thing to change, after the rest of this list is closed — not the first.
+12. **Open Graph image** — `/og/default.png`, 1200×630. Referenced by every page and not yet created. Either produce it or strip the `images` entries from `lib/seo.js`.
 
 ---
 
