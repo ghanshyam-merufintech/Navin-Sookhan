@@ -35,7 +35,7 @@ export default function HomePage() {
       <section className="relative overflow-hidden border-b border-line bg-white pb-14 pt-10 sm:pb-16 lg:pb-24 lg:pt-16">
         <div className="pointer-events-none absolute inset-0 grid-faint" aria-hidden="true" />
         <div className="pointer-events-none absolute inset-0 wash-ember" aria-hidden="true" />
-        <div className="pointer-events-none absolute inset-0 wash-signal" aria-hidden="true" />
+        <div className="pointer-events-none absolute inset-0 wash-indigo" aria-hidden="true" />
         <div className="wrap relative">
           <div className="grid items-center gap-10 lg:grid-cols-[1.12fr_1fr] lg:gap-14">
             <div>
@@ -47,7 +47,7 @@ export default function HomePage() {
               <ul className="mt-6 flex flex-wrap gap-x-5 gap-y-2">
                 {home.hero.proof.map((item) => (
                   <li key={item} className="flex items-center gap-2 text-sm text-ink-muted">
-                    <CheckIcon className="h-4 w-4 text-ember-400" />
+                    <CheckIcon className="h-4 w-4 text-leaf-700" />
                     <Txt>{item}</Txt>
                   </li>
                 ))}

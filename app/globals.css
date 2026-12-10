@@ -142,9 +142,9 @@
 
   /* Small pill marking a surface the AI actually drives. */
   .chip-ai {
-    @apply inline-flex items-center gap-1.5 rounded-full border border-signal-500/30
-      bg-signal-400/10 px-2.5 py-1 text-[0.6875rem] font-semibold uppercase
-      tracking-[0.1em] text-signal-700;
+    @apply inline-flex items-center gap-1.5 rounded-full border border-indigo-500/25
+      bg-indigo-50 px-2.5 py-1 text-[0.6875rem] font-semibold uppercase
+      tracking-[0.1em] text-indigo-700;
   }
 
   .chip {
@@ -183,8 +183,8 @@
     background-image: radial-gradient(58rem 30rem at 12% -15%, rgba(255, 144, 64, 0.13), transparent 68%);
   }
 
-  .wash-signal {
-    background-image: radial-gradient(44rem 24rem at 92% -5%, rgba(34, 184, 224, 0.1), transparent 68%);
+  .wash-indigo {
+    background-image: radial-gradient(44rem 24rem at 92% -5%, rgba(46, 49, 146, 0.09), transparent 68%);
   }
 
   /* Faint grid, used behind feature sections to read as a product surface. */

@@ -20,7 +20,7 @@ function Cell({ value }) {
   if (value === true) {
     return (
       <>
-        <CheckIcon className="mx-auto text-ember-700" />
+        <CheckIcon className="mx-auto text-leaf-700" />
         <span className="sr-only">Included</span>
       </>
     );

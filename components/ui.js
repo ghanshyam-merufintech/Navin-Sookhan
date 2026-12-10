@@ -33,8 +33,9 @@ export function Section({ children, className = '', tone = 'white', id }) {
     // Product-feature surface: faint grid plus a warm wash.
     night: 'bg-surface grid-faint',
     // The AI sections. White base so the tiles read cleanly, with the
-    // warm and cool washes layered behind them.
-    ai: 'bg-white wash-ember',
+    // indigo wash behind them — indigo is the brand's AI colour, so the
+    // surface itself says which parts the software drives.
+    ai: 'bg-white wash-indigo',
     brand: 'bg-ember-50',
   };
   return (
@@ -121,7 +122,7 @@ export function Checklist({ items, columns = 1, className = '' }) {
     <ul className={`grid gap-x-8 gap-y-3 ${columns === 2 ? 'sm:grid-cols-2' : ''} ${className}`}>
       {items.map((item, i) => (
         <li key={i} className="flex gap-3">
-          <CheckIcon className="mt-0.5 text-ember-600" />
+          <CheckIcon className="mt-0.5 text-leaf-700" />
           <span className="body text-ink">
             <Txt>{item}</Txt>
           </span>
@@ -138,7 +139,7 @@ export function IncludedList({ items }) {
       {items.map((item, i) => (
         <li key={i} className="card">
           <div className="flex gap-3">
-            <CheckIcon className="mt-1 text-ember-600" />
+            <CheckIcon className="mt-1 text-leaf-700" />
             <div>
               <h3 className="h3">
                 <Txt>{item.title}</Txt>
@@ -311,7 +312,7 @@ export function TileGrid({ items, className = '' }) {
             <ul className="mt-4 space-y-2">
               {item.points.map((point, j) => (
                 <li key={j} className="flex gap-2.5 text-sm leading-relaxed text-ink-muted">
-                  <CheckIcon className="mt-0.5 h-4 w-4 text-ember-600" />
+                  <CheckIcon className="mt-0.5 h-4 w-4 text-leaf-700" />
                   <span>
                     <Txt>{point}</Txt>
                   </span>

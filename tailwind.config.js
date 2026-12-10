@@ -16,9 +16,19 @@
  * white and is the only orange used for text on a light background. The pure
  * #FF9040 is reserved for dark surfaces (8.2:1 on #0E1318) and for decoration.
  *
- * `signal` is the one colour NOT from Canva. It marks genuinely AI-driven
- * surfaces — the agent, auto-categorisation, anomaly detection — so "this part
- * is the AI" is a visual fact rather than a claim in the copy. Used sparingly.
+ * `indigo` and `leaf` are the other two colours of the SookhanBooks logo,
+ * supplied by the client on 10 December 2026 and sampled from the artwork
+ * itself. Each has one job, so the palette stays legible:
+ *
+ *   ember   ACTION       buttons, CTAs, the things to click
+ *   indigo  BRAND / AI   machine-driven surfaces — the agent,
+ *                        auto-categorisation, anomaly detection — so "this
+ *                        part is the AI" is a visual fact, not a copy claim
+ *   leaf    AFFIRMATIVE  ticks, "included", settled, confirmed
+ *
+ * Indigo replaced an invented cyan that appeared in no brand asset. Read each
+ * ramp's own note before using it: the logo's green and orange are both too
+ * light to carry meaning on white, and the ramps say which steps may.
  */
 
 module.exports = {
@@ -63,27 +73,52 @@ module.exports = {
         },
 
         /*
-         * The other two colours in the supplied SookhanBooks logo. Available
-         * as tokens so anything placed next to the mark can match it exactly,
-         * rather than being eyeballed. Not yet applied across the site — that
-         * is a design decision, not a tidy-up.
+         * INDIGO — the logo's wordmark colour, extended into a ramp.
+         *
+         * This deliberately overrides Tailwind's built-in `indigo`, which is
+         * unused here. Indigo carries the brand and marks machine-driven
+         * surfaces; it replaced an invented cyan that appeared in no brand
+         * asset. At 10.7:1 on white it is the most versatile colour we have —
+         * safe for body text and as a filled surface with white text on it.
          */
-        leaf: {
-          300: '#7ED957', // the light green inside the $ device
-          500: '#4DBD15', // the dominant green of the front banknote
-          700: '#2F7A08', // darkened for text on white (AA)
-        },
         indigo: {
-          500: '#2E3192', // the wordmark colour
-          700: '#232573',
+          50: '#EFEFF8',
+          100: '#DBDCF0',
+          200: '#BCBDE3',
+          300: '#9193D0',
+          400: '#6165B4',
+          500: '#2E3192', // logo exact — 10.7:1 on white
+          600: '#282A7E',
+          700: '#232573', // 13.3:1 on white
+          800: '#1B1D5C',
+          900: '#141545',
         },
 
-        // AI-specific accent. Not from Canva; marks machine-driven surfaces.
-        signal: {
-          400: '#56D4F5',
-          500: '#22B8E0',
-          600: '#0E90B5',
-          700: '#0B7291', // 5.0:1 on white
+        /*
+         * LEAF — the logo's green, extended into a ramp.
+         *
+         * Reserved for affirmative meaning: ticks, "included", confirmation.
+         * In an accounting context green reads as money and as "this is
+         * settled", so it is never used for a neutral decorative accent.
+         *
+         * CONTRAST WARNING. The logo's own green (500) is 2.4:1 on white and
+         * its light green (300) is 1.8:1. Both fail even the 3:1 required of
+         * meaningful non-text UI, so neither may carry meaning on a light
+         * surface — they are fills and decoration only. A tick or any icon
+         * that means something uses 700 (5.4:1); 600 (3.8:1) is the floor for
+         * large shapes.
+         */
+        leaf: {
+          50: '#F1FBEA',
+          100: '#DEF5CE',
+          200: '#BFEBA3',
+          300: '#7ED957', // logo exact, light — decoration only (1.8:1)
+          400: '#63CB33',
+          500: '#4DBD15', // logo exact — decoration only (2.4:1)
+          600: '#3D9611', // 3.8:1 — large non-text shapes only
+          700: '#2F7A08', // 5.4:1 — the only green for icons and text
+          800: '#255F06',
+          900: '#1C4705',
         },
 
         surface: '#F7F9FB',
@@ -114,13 +149,11 @@ module.exports = {
         lift: '0 2px 4px rgba(11, 18, 24, 0.06), 0 18px 40px -18px rgba(11, 18, 24, 0.26)',
         // Warm lift used on the dark AI surfaces.
         glow: '0 0 0 1px rgba(255, 144, 64, 0.16), 0 18px 50px -20px rgba(255, 144, 64, 0.35)',
-        'glow-signal': '0 0 0 1px rgba(86, 212, 245, 0.18), 0 18px 50px -20px rgba(34, 184, 224, 0.32)',
       },
 
       backgroundImage: {
-        'grad-ember': 'linear-gradient(135deg, #FF9040 0%, #F57318 55%, #D25A09 100%)',
+        'grad-ember': 'linear-gradient(135deg, #FF9040 0%, #F68712 55%, #D25A09 100%)',
         'grad-night': 'linear-gradient(165deg, #161D25 0%, #0E1318 55%, #070A0D 100%)',
-        'grad-signal': 'linear-gradient(135deg, #56D4F5 0%, #22B8E0 100%)',
       },
 
       keyframes: {

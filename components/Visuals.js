@@ -47,8 +47,8 @@ export function HeroVisual({ className = '' }) {
         <rect x="56" y="150" width="122" height="8" rx="4" fill="#FFE4D1" />
         <rect x="56" y="176" width="260" height="8" rx="4" fill="#EEF2F6" />
         <rect x="56" y="176" width="190" height="8" rx="4" fill="#FF9040" />
-        <rect x="56" y="210" width="128" height="26" rx="8" fill="#FFF4EC" stroke="#FFE4D1" />
-        <path d="M68 223l6 6 12-13" fill="none" stroke="#2C3845" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+        <rect x="56" y="210" width="128" height="26" rx="8" fill="#F1FBEA" stroke="#DEF5CE" />
+        <path d="M68 223l6 6 12-13" fill="none" stroke="#2F7A08" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
         <rect x="94" y="219" width="78" height="8" rx="4" fill="#2C3845" opacity="0.55" />
       </g>
 
