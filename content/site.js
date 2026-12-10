@@ -151,10 +151,22 @@ export const software = {
   // ---------------------------------------------------------------------
   featuresConfirmed: true,
   logo: {
-    // The product's own mark. A real logo asset, not a typed wordmark.
-    path: '/brand/sookhanbooks-logo.svg',
-    present: false,
-    alt: 'SookhanBooks logo',
+    // The real product lockup — mark plus wordmark. Supplied by the client
+    // on 10 December 2026, so this is no longer a placeholder.
+    // Generated from public/brand/src/ by scripts/make-brand-assets.py.
+    path: '/brand/sookhanbooks-logo.png',
+    present: true,
+    alt: 'SookhanBooks',
+    width: 817,
+    height: 256,
+  },
+  // The mark on its own, used for the header, the favicon and the social card.
+  mark: {
+    path: '/brand/sookhanbooks-mark.png',
+    present: true,
+    alt: 'SookhanBooks',
+    width: 512,
+    height: 512,
   },
 };
 

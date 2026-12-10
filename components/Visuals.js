@@ -59,7 +59,7 @@ export function HeroVisual({ className = '' }) {
         <path
           d="M270 330c22-8 34 6 56-14s34 10 56-26 36-4 58-38"
           fill="none"
-          stroke="#F57318"
+          stroke="#F68712"
           strokeWidth="3"
           strokeLinecap="round"
         />
@@ -103,7 +103,7 @@ export function LedgerMotif({ className = '' }) {
           <path
             d={`M278 ${63 + i * 46}l5 5 10-11`}
             fill="none"
-            stroke="#F57318"
+            stroke="#F68712"
             strokeWidth="2.5"
             strokeLinecap="round"
             strokeLinejoin="round"
@@ -146,7 +146,7 @@ export function ReportMotif({ className = '' }) {
           width="16"
           height={((i * 17) % 76) + 10}
           rx="3"
-          fill={i === 3 ? '#F57318' : '#FFE4D1'}
+          fill={i === 3 ? '#F68712' : '#FFE4D1'}
         />
       ))}
       <line x1="266" y1="252" x2="422" y2="252" stroke="#E2E8EE" strokeWidth="1.5" />
@@ -172,11 +172,11 @@ export function ForecastMotif({ className = '' }) {
       <path
         d="M71 206c28-14 56 10 84-12s56 18 84-8 56 6 84-18"
         fill="none"
-        stroke="#F57318"
+        stroke="#F68712"
         strokeWidth="3"
         strokeLinecap="round"
       />
-      <circle cx="323" cy="156" r="6" fill="#FFFFFF" stroke="#F57318" strokeWidth="3" />
+      <circle cx="323" cy="156" r="6" fill="#FFFFFF" stroke="#F68712" strokeWidth="3" />
     </svg>
   );
 }
