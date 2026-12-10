@@ -25,21 +25,37 @@ gh pr create --fill
 ```
 
 `.github/CODEOWNERS` assigns the review. It does not by itself refuse a direct
-push: that needs a branch protection rule on `main`, which an admin sets once:
+push: that needs a branch protection rule on `main`. **This rule is applied**
+(10 December 2026). To re-apply or change it, an admin runs:
 
 ```bash
 gh api -X PUT repos/ghanshyam-merufintech/Navin-Sookhan/branches/main/protection \
-  -H "Accept: application/vnd.github+json" \
-  -f "required_pull_request_reviews[required_approving_review_count]=0" \
-  -F "required_pull_request_reviews[require_code_owner_reviews]=false" \
-  -F "enforce_admins=false" \
-  -F "required_status_checks=null" \
-  -F "restrictions=null"
+  -H "Accept: application/vnd.github+json" --input - <<'JSON'
+{
+  "required_status_checks": null,
+  "enforce_admins": false,
+  "required_pull_request_reviews": {
+    "required_approving_review_count": 0,
+    "require_code_owner_reviews": false,
+    "dismiss_stale_reviews": false
+  },
+  "restrictions": null
+}
+JSON
 ```
 
-That requires a PR for every change to `main` while still letting you merge
-your own. Raise `required_approving_review_count` or set `enforce_admins=true`
-if you want it stricter.
+The payload has to go in as JSON. `-f` sends every value as a string and the
+API rejects `required_approving_review_count` unless it is a real integer.
+
+What it does: a PR is required for every change to `main`, you can merge your
+own without a second approver, and force-pushes and branch deletion are
+refused.
+
+**`enforce_admins` is `false`, so repository admins are exempt.** You are an
+admin, so you can still push straight to `main`; the rule stops everyone else.
+Set it to `true` if you want the rule to apply to you as well — then even you
+have to go through a PR, which is the point of the rule if you are the only
+person with write access.
 
 Note that this repository is **public**. The site itself is held out of search
 until launch, but anything committed here is readable by anyone.
