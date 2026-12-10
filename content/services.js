@@ -18,7 +18,6 @@ export const services = [
       title: 'Outsourced Bookkeeping Services | Navin Sookhan',
       description:
         'Outsourced bookkeeping: weekly categorization, bank reconciliation, payables and receivables, and a clean general ledger. From $399 per month.',
-      keywords: ['bookkeeping services', 'outsourced bookkeeping', 'bank reconciliation services', 'accounts payable processing'],
     },
     h1: 'Bookkeeping services',
     promise: 'Accurate, up-to-date books, every month, without the backlog.',
@@ -128,7 +127,6 @@ export const services = [
       title: 'Monthly Management Reports & Accounting',
       description:
         'Month-end close, profit and loss, balance sheet and cash flow, plus a monthly management report with KPIs, budget variance and written commentary.',
-      keywords: ['monthly management reports', 'month-end close', 'management accounts', 'accounting for small business'],
     },
     h1: 'Accounting and monthly management reports',
     promise: 'Close your month in days, not weeks, and see the numbers that matter.',
@@ -217,7 +215,6 @@ export const services = [
       title: 'Financial Advisory for Small Business',
       description:
         'Cash flow management, 13-week forecasting, budgeting, scenario models and business planning for small businesses, built on your own accounting records.',
-      keywords: ['financial advisory for small business', 'cash flow forecasting', 'budgeting', 'financial forecasting'],
     },
     h1: 'Financial advisory',
     promise: 'Decisions backed by real numbers, not guesses.',
@@ -309,7 +306,6 @@ export const services = [
       title: 'Investment & Wealth Planning Support',
       description:
         'Planning support for business and personal surplus cash: a goal-based framework, documented decisions, and referral to a licensed adviser where needed.',
-      keywords: ['investment planning', 'wealth planning', 'goal based planning', 'surplus cash planning'],
     },
     h1: 'Investment and wealth planning',
     promise: 'A clear plan for business and personal surplus cash.',

@@ -22,7 +22,7 @@ export default function FaqPage() {
           <Breadcrumbs trail={trail} />
           <p className="eyebrow">FAQ</p>
           <h1 className="h1 mt-3 max-w-3xl">{faqPage.h1}</h1>
-          <p className="mt-5 max-w-xl text-xl font-medium leading-snug text-brand-700">{faqPage.promise}</p>
+          <p className="mt-5 max-w-xl text-xl font-medium leading-snug text-ink">{faqPage.promise}</p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <Btn href="/contact/" variant="primary" dataCta="faq-hero-consultation">
               Book a Consultation
@@ -36,9 +36,9 @@ export default function FaqPage() {
 
       <Section>
         <Faq items={faqPage.items} className="mt-0" />
-        <div className="mt-10 rounded-xl border border-brand-200 bg-brand-50 p-6">
-          <h2 className="h3 text-brand-900">Still have a question?</h2>
-          <p className="mt-2 max-w-prose text-[0.9375rem] leading-relaxed text-brand-800">
+        <div className="mt-10 rounded-xl border border-line bg-surface p-6">
+          <h2 className="h3 text-ink">Still have a question?</h2>
+          <p className="mt-2 max-w-prose text-[0.9375rem] leading-relaxed text-ink">
             Email <Txt>{site.contact.email}</Txt> or book a consultation. If it is something we should have answered
             here, we will add it.
           </p>

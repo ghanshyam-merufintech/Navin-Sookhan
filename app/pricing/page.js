@@ -20,7 +20,7 @@ function Cell({ value }) {
   if (value === true) {
     return (
       <>
-        <CheckIcon className="mx-auto text-brand-600" />
+        <CheckIcon className="mx-auto text-ember-700" />
         <span className="sr-only">Included</span>
       </>
     );
@@ -81,7 +81,7 @@ export default function PricingPage() {
                     <span className="block text-lg font-semibold text-ink">
                       <Txt>{col}</Txt>
                     </span>
-                    <span className="mt-1 block text-[0.9375rem] font-medium text-brand-700">
+                    <span className="mt-1 block text-[0.9375rem] font-medium text-ink">
                       <Txt>{bk.priceRow[i]}</Txt>
                     </span>
                   </th>
@@ -123,7 +123,7 @@ export default function PricingPage() {
               <h3 className="h3">
                 <Txt>{col}</Txt>
               </h3>
-              <p className="mt-2 text-lg font-medium text-brand-700">
+              <p className="mt-2 text-lg font-medium text-ink">
                 <Txt>{bk.priceRow[idx]}</Txt>
               </p>
               <dl className="mt-5 space-y-2.5 border-t border-line pt-5">
@@ -151,14 +151,14 @@ export default function PricingPage() {
       {/* 2. Software, 3. Advisory */}
       <Section tone="surface">
         <div className="grid gap-6 lg:grid-cols-2">
-          <div className="card flex flex-col ring-2 ring-brand-500 ring-offset-2" id="software">
+          <div className="card flex flex-col ring-2 ring-ember-500 ring-offset-2" id="software">
             <p className="eyebrow">2. Software</p>
             <h2 className="h3 mt-3">{pricingPage.softwareBlock.heading}</h2>
             <p className="mt-4 flex items-baseline gap-2">
               <span className="text-4xl font-semibold tracking-tight text-ink">{pricingPage.softwareBlock.price}</span>
               <span className="text-sm text-ink-soft">{pricingPage.softwareBlock.unit}</span>
             </p>
-            <p className="mt-2 font-medium text-brand-700">{pricingPage.softwareBlock.line}</p>
+            <p className="mt-2 font-medium text-ink">{pricingPage.softwareBlock.line}</p>
             <div className="mt-6 grid gap-3">
               <Btn href={pricingPage.softwareBlock.cta.href} variant="primary" dataCta="pricing-software-signup">
                 {pricingPage.softwareBlock.cta.label}

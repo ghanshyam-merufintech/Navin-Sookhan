@@ -68,7 +68,7 @@ export default function Header() {
                     aria-expanded={servicesOpen}
                     aria-haspopup="true"
                     className={`flex items-center gap-1.5 rounded-md px-3 py-2 text-[0.9375rem] font-medium transition-colors ${
-                      isActive(item.href) ? 'text-accent' : 'text-ink-muted hover:text-ink'
+                      isActive(item.href) ? 'text-ember-700' : 'text-ink-muted hover:text-ink'
                     }`}
                   >
                     {item.label}
@@ -88,7 +88,7 @@ export default function Header() {
                     <div className="absolute left-0 top-full z-50 mt-1 w-[22rem] rounded-xl border border-line bg-white p-2 shadow-lift">
                       <Link
                         href={item.href}
-                        className="block rounded-lg px-3 py-2.5 text-sm font-semibold text-ink hover:bg-brand-50"
+                        className="block rounded-lg px-3 py-2.5 text-sm font-semibold text-ink hover:bg-surface"
                       >
                         All services
                       </Link>
@@ -97,7 +97,7 @@ export default function Header() {
                           <li key={child.href}>
                             <Link
                               href={child.href}
-                              className="block rounded-lg px-3 py-2.5 text-sm text-ink-muted hover:bg-brand-50 hover:text-ink"
+                              className="block rounded-lg px-3 py-2.5 text-sm text-ink-muted hover:bg-surface hover:text-ink"
                             >
                               {child.label}
                             </Link>
@@ -112,7 +112,7 @@ export default function Header() {
                   <Link
                     href={item.href}
                     className={`block rounded-md px-3 py-2 text-[0.9375rem] font-medium transition-colors ${
-                      isActive(item.href) ? 'text-accent' : 'text-ink-muted hover:text-ink'
+                      isActive(item.href) ? 'text-ember-700' : 'text-ink-muted hover:text-ink'
                     }`}
                   >
                     {item.label}
@@ -161,7 +161,7 @@ export default function Header() {
                     {item.label}
                   </Link>
                   {item.children ? (
-                    <ul className="mb-2 ml-1 space-y-1 border-l-2 border-brand-100 pl-4">
+                    <ul className="mb-2 ml-1 space-y-1 border-l-2 border-line pl-4">
                       {item.children.map((child) => (
                         <li key={child.href}>
                           <Link href={child.href} className="block py-2 text-[0.9375rem] text-ink-muted">

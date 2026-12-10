@@ -31,7 +31,7 @@ function Extras({ service }) {
           <SectionHead eyebrow="Communication" heading={extra.heading} sub={extra.body} />
           <div className="mt-8 grid gap-8 lg:grid-cols-[1.2fr_1fr]">
             <Checklist items={extra.list} />
-            <div className="card bg-brand-50">
+            <div className="card bg-surface">
               <h3 className="h3">How to reach us</h3>
               <p className="body mt-2.5 text-[0.9375rem]">
                 <Txt>{extra.footer}</Txt>
@@ -116,13 +116,13 @@ export default async function ServicePage({ params }) {
         <SectionHead heading={service.included.heading} />
         <IncludedList items={service.included.items} />
         {service.pricingCallout ? (
-          <div className="mt-10 rounded-xl border border-brand-200 bg-brand-50 p-6 sm:flex sm:items-center sm:justify-between sm:gap-8">
+          <div className="mt-10 rounded-xl border border-line bg-surface p-6 sm:flex sm:items-center sm:justify-between sm:gap-8">
             <div className="max-w-xl">
-              <h3 className="h3 text-brand-900">{service.pricingCallout.heading}</h3>
-              <p className="mt-2 text-lg font-medium text-brand-800">
+              <h3 className="h3 text-ink">{service.pricingCallout.heading}</h3>
+              <p className="mt-2 text-lg font-medium text-ink">
                 <Txt>{service.pricingCallout.body}</Txt>
               </p>
-              <p className="mt-2 text-[0.9375rem] leading-relaxed text-brand-800">
+              <p className="mt-2 text-[0.9375rem] leading-relaxed text-ink">
                 <Txt>{service.pricingCallout.note}</Txt>
               </p>
             </div>
@@ -184,7 +184,7 @@ export default async function ServicePage({ params }) {
                 </Link>
               </article>
             ))}
-            <article className="card bg-brand-50">
+            <article className="card bg-surface">
               <h3 className="h3">Accounting software</h3>
               <p className="body mt-2.5 text-[0.9375rem]">
                 The ledger all of this runs on. {site.pricing.softwarePlanName} is {site.pricing.softwarePriceLabel},

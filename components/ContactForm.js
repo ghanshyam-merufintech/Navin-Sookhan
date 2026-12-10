@@ -13,7 +13,7 @@ const FORM_ENDPOINT = null;
 
 const fieldBase =
   'mt-1.5 block w-full rounded-lg border border-line bg-white px-3.5 py-2.5 text-[0.9375rem] text-ink ' +
-  'placeholder:text-ink-soft focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/30';
+  'placeholder:text-ink-soft focus:border-ember-500 focus:outline-none focus:ring-2 focus:ring-ember-500/30';
 
 function Field({ label, name, type = 'text', required = false, autoComplete, placeholder, error, children, hint }) {
   const id = `f-${name}`;
@@ -22,7 +22,7 @@ function Field({ label, name, type = 'text', required = false, autoComplete, pla
       <label htmlFor={id} className="block text-[0.9375rem] font-medium text-ink">
         {label}
         {required ? (
-          <span className="text-accent" aria-hidden="true">
+          <span className="text-ember-700" aria-hidden="true">
             {' '}
             *
           </span>
@@ -106,7 +106,7 @@ export default function ContactForm() {
     <form onSubmit={onSubmit} noValidate className="card">
       <h2 className="h3">{form.heading}</h2>
       <p className="mt-2 text-[0.9375rem] text-ink-muted">
-        Fields marked <span className="text-accent">*</span> are required.
+        Fields marked <span className="text-ember-700">*</span> are required.
       </p>
 
       <div className="mt-6 grid gap-5 sm:grid-cols-2">
@@ -159,7 +159,7 @@ export default function ContactForm() {
               id="f-consent"
               name="consent"
               type="checkbox"
-              className="mt-1 h-4 w-4 rounded border-line text-accent focus:ring-2 focus:ring-accent/30"
+              className="mt-1 h-4 w-4 rounded border-line text-ember-700 focus:ring-2 focus:ring-ember-500/30"
               aria-invalid={errors.consent ? 'true' : undefined}
               aria-describedby={errors.consent ? 'f-consent-error' : undefined}
             />

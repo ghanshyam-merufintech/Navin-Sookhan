@@ -45,7 +45,7 @@ export default function ServicesOverviewPage() {
                 <div>{Motif ? <Motif className="h-auto w-full rounded-lg" /> : null}</div>
                 <div>
                   <h3 className="h2 text-2xl sm:text-[1.75rem]">{service.cardTitle}</h3>
-                  <p className="mt-3 text-lg font-medium leading-snug text-brand-700">
+                  <p className="mt-3 text-lg font-medium leading-snug text-ink">
                     <Txt>{service.promise}</Txt>
                   </p>
                   <p className="body mt-3">{service.cardBody}</p>
@@ -70,9 +70,9 @@ export default function ServicesOverviewPage() {
           sub="The order matters. Advice built on records nobody has reconciled is guesswork with a spreadsheet attached."
         />
         <Steps items={servicesOverview.howItFits.steps} columns={4} />
-        <div className="mt-10 rounded-xl border border-brand-200 bg-brand-50 p-6">
-          <h3 className="h3 text-brand-900">And the software underneath</h3>
-          <p className="mt-2 max-w-prose text-[0.9375rem] leading-relaxed text-brand-800">
+        <div className="mt-10 rounded-xl border border-line bg-surface p-6">
+          <h3 className="h3 text-ink">And the software underneath</h3>
+          <p className="mt-2 max-w-prose text-[0.9375rem] leading-relaxed text-ink">
             {site.pricing.softwarePlanName} is the ledger all four services run on, at {site.pricing.softwarePriceLabel}{' '}
             with all Pro features included. You can take the software on its own, or have our team run it for you.
           </p>

@@ -11,6 +11,7 @@ const load = (p) => import(pathToFileURL(join(root, p)).href);
 
 const { site, software, disclaimer, lastReviewed } = await load('content/site.js');
 const { services } = await load('content/services.js');
+const { capabilities, aiQuestions, aiBoundaries } = await load('content/software.js');
 const p = await load('content/pages.js');
 
 const out = [];
@@ -185,7 +186,7 @@ bullets([`H1: ${p.softwarePage.h1}`, `Positioning: ${p.softwarePage.promise}`]);
 para(p.softwarePage.intro);
 h(3, p.softwarePage.featuresHeading);
 para(`_${p.softwarePage.featuresNote}_`);
-software.features.forEach((f) => w(`- **${f.title}** — ${f.body}`));
+capabilities.forEach((c) => w(`- **${c.label}** — ${c.body}`));
 w();
 h(3, `Plan: ${p.softwarePage.plan.name}`);
 bullets([

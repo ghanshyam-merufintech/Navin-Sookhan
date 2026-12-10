@@ -137,17 +137,19 @@ export const software = {
   // is not named on the front end; it is covered generically in the terms and
   // the disclaimer, which is where it legally matters.
   positioning: `Your own accounting software, under the ${site.brand} banner.`,
-  // NOTE: feature list is a PLACEHOLDER set pending confirmation.
-  // Nothing here should be presented to a client as final.
-  featuresConfirmed: false,
-  features: [
-    { title: 'Automated bank feeds', body: 'Connected accounts pull transactions in without manual imports. [CONFIRM]' },
-    { title: 'AI-assisted categorization', body: 'Transactions are coded against your chart of accounts, with suggestions you can accept or change. [CONFIRM]' },
-    { title: 'Invoicing', body: 'Raise, send and track invoices, and see what is outstanding. [CONFIRM]' },
-    { title: 'Bill management', body: 'Capture bills, code them, route them for approval and track payment. [CONFIRM]' },
-    { title: 'Reconciliation', body: 'Match transactions against statements and clear differences. [CONFIRM]' },
-    { title: 'Reporting', body: 'Profit and loss, balance sheet, cash flow and the reports built on them. [CONFIRM]' },
-  ],
+  // ---------------------------------------------------------------------
+  // The feature list no longer lives here.
+  //
+  // It was a placeholder set invented as scaffolding. On 10 December 2026 it
+  // was replaced by content/software.js, which is sourced from the platform's
+  // own feature registry and carries its provenance in the file. Do not add a
+  // `features` array back to this file: software.js imports site.js, so the
+  // dependency only runs one way, and splitting the feature data across both
+  // is how the two drift apart.
+  //
+  // featuresConfirmed is kept as `true` because the replacement data is real.
+  // ---------------------------------------------------------------------
+  featuresConfirmed: true,
   logo: {
     // The product's own mark. A real logo asset, not a typed wordmark.
     path: '/brand/sookhanbooks-logo.svg',
