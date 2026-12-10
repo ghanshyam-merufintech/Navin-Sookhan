@@ -50,9 +50,9 @@ export default function SampleReport() {
 
   return (
     <div className="mt-8 overflow-hidden rounded-xl border border-line bg-white">
-      <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-line bg-brand-900 px-5 py-4 sm:px-6">
+      <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-line bg-night-900 px-5 py-4 sm:px-6">
         <p className="font-semibold text-white">Monthly management report</p>
-        <p className="text-sm text-brand-200">Structure only — no figures shown</p>
+        <p className="text-sm text-night-200">Structure only — no figures shown</p>
       </div>
       <dl className="divide-y divide-line">
         {sections.map((s) => (

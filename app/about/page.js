@@ -25,7 +25,7 @@ export default function AboutPage() {
               <h1 className="h1 mt-3">
                 <Txt>{aboutPage.h1}</Txt>
               </h1>
-              <p className="mt-5 max-w-xl text-xl font-medium leading-snug text-brand-700">
+              <p className="mt-5 max-w-xl text-xl font-medium leading-snug text-ink">
                 <Txt>{aboutPage.promise}</Txt>
               </p>
               <div className="mt-6 max-w-prose space-y-4">

@@ -9,22 +9,51 @@ import { site, software, disclaimer } from './site.js';
 export const home = {
   slug: '/',
   seo: {
-    title: 'Bookkeeping, Accounting & Advisory | Navin Sookhan',
+    // Primary: "AI bookkeeping and accounting services" (content/keywords.js).
+    title: 'AI Accounting Software & Bookkeeping | Navin Sookhan',
     description:
-      'Bookkeeping, accounting, financial advisory and your own accounting software in one place. Bookkeeping from $399 per month. Pro software $99 per month.',
-    keywords: [
-      'bookkeeping services',
-      'outsourced bookkeeping',
-      'accounting software for small business',
-      'financial advisory for small business',
-    ],
+      'AI accounting software with a real bookkeeper behind it. SookhanBooks from $99 a month, bookkeeping from $399. Reviewed and signed off by a person.',
   },
   hero: {
-    h1: 'Your books, your cash flow and your growth plan, handled in one place.',
-    sub: 'Bookkeeping, accounting, financial advisory and your own accounting software, all under one roof.',
-    primaryCta: { label: 'Sign Up for Accounting Software', href: site.links.signUp },
+    // The positioning turns on the second clause, not the first. Plenty of
+    // products claim the AI; almost none of them put a named accountable
+    // person behind the output. The US search data is full of "will AI
+    // replace accountants" — this answers that in the H1 rather than
+    // waiting for the FAQ.
+    h1: `${software.name}: AI accounting software, with a real bookkeeper behind it.`,
+    sub: 'The software reads your bills, matches your bank lines and categorizes as it goes. We review what it did, close your month and sign it off. You get the speed of automation without having to trust it blindly.',
+    primaryCta: { label: `Sign Up for ${software.name}`, href: site.links.signUp },
     secondaryCta: { label: 'Book a Consultation', href: '/contact/' },
     note: `${site.pricing.softwarePlanName} is ${site.pricing.softwarePriceLabel}. Bookkeeping packages start from ${site.pricing.bookkeepingFromLabel}.`,
+    // Short, checkable statements. No figures, because none are confirmed.
+    proof: [
+      'Read-only bank connections',
+      'Nothing files without approval',
+      'A person closes every month',
+    ],
+  },
+
+  /**
+   * The AI section. Leads the page, because the software is now the headline
+   * product. The capability tiles come from content/software.js, which is
+   * sourced from the platform's own feature registry.
+   */
+  aiSection: {
+    eyebrow: 'What the software does',
+    heading: 'The repetitive half of bookkeeping, done as it happens',
+    sub: 'Not a chatbot bolted onto a ledger. The automation sits inside the workflow, so the books are close to current rather than reconstructed at month end.',
+    cta: { label: `Explore ${software.name}`, href: '/accounting-software/' },
+  },
+
+  /**
+   * Answers the anxiety queries directly — "will AI replace accountants",
+   * "can AI do accounting". Published on the home page rather than buried,
+   * because it is the objection that decides the sale.
+   */
+  aiHonesty: {
+    eyebrow: 'The honest version',
+    heading: 'What the AI does not do',
+    sub: 'Every automated finance product is cheerful about its capabilities. The boundaries matter more, so here they are.',
   },
   fourWays: {
     heading: 'Four ways we work with you',
@@ -121,18 +150,27 @@ export const home = {
           'We were four months behind and dreading year-end. They told us exactly what state the books were in, gave us a date we would be current by, and hit it. The weekly update means I never have to ask.',
         name: 'Sample name',
         business: 'Sample business, industry',
+        // Client logo, not a headshot: a business can supply a logo, and a
+        // stock portrait beside an endorsement reads as invented.
+        logo: { present: false, path: null, alt: null },
       },
       {
         quote:
           'The management report is the first one I have actually read. Three numbers I care about, the variance, and a paragraph telling me why it moved. It takes five minutes and I know where we stand.',
         name: 'Sample name',
         business: 'Sample business, industry',
+        // Client logo, not a headshot: a business can supply a logo, and a
+        // stock portrait beside an endorsement reads as invented.
+        logo: { present: false, path: null, alt: null },
       },
       {
         quote:
           'We nearly took on two hires we could not have afforded past March. The 13-week cash flow made that obvious before we signed anything, and it was built from our own books rather than a guess.',
         name: 'Sample name',
         business: 'Sample business, industry',
+        // Client logo, not a headshot: a business can supply a logo, and a
+        // stock portrait beside an endorsement reads as invented.
+        logo: { present: false, path: null, alt: null },
       },
     ],
   },
@@ -148,7 +186,6 @@ export const servicesOverview = {
     title: 'Accounting & Bookkeeping Services | Navin Sookhan',
     description:
       'Bookkeeping, accounting and monthly management reports, financial advisory, and investment and wealth planning support for small and mid-sized businesses.',
-    keywords: ['bookkeeping services', 'monthly management reports', 'financial advisory for small business'],
   },
   h1: 'Services',
   promise: 'Four services, one ledger, one point of contact.',
@@ -180,18 +217,35 @@ export const servicesOverview = {
 export const softwarePage = {
   slug: '/accounting-software/',
   seo: {
-    title: 'SookhanBooks Accounting Software | Navin Sookhan',
+    // Primary: "AI bookkeeping software for small business".
+    title: 'AI Bookkeeping Software for Small Business | SookhanBooks',
     description:
-      'Your own accounting software. One plan: SookhanBooks Pro at $99 per month, with all Pro features included. Sign up, or book a demo and we will show you.',
-    keywords: ['accounting software for small business', 'AI accounting software', 'bookkeeping software'],
+      'AI bookkeeping software for small business: bills read, bank lines matched, books kept current. SookhanBooks Pro is $99 a month, reviewed by a person.',
   },
-  h1: 'SookhanBooks accounting software',
+  h1: 'AI bookkeeping software for small business',
   promise: software.positioning,
   intro:
-    'SookhanBooks is AI-native finance automation for small and mid-sized businesses. It handles the mechanical work, connecting accounts, coding transactions, chasing bills and producing reports, so the time you pay for goes into judgement rather than data entry. You can run it yourself, or have our team run it for you.',
-  featuresHeading: 'What is included in Pro',
+    'SookhanBooks reads your bills, matches your bank lines and categorizes as it goes, so the books stay close to current instead of being rebuilt at month end. The automation handles the mechanical work. The judgement — what the numbers mean and what to do about them — stays with people. You can run it yourself, or have our team run it for you.',
+  featuresHeading: 'What the software does',
   featuresNote:
-    'The feature list below is a placeholder pending confirmation from the SookhanBooks product team. Items marked [CONFIRM] must be verified before launch.',
+    'Every capability below is a real feature of the platform, listed in content/software.js with its provenance. Nothing here is aspirational.',
+
+  /**
+   * Answers the four questions US searchers actually ask about AI and
+   * accounting. Sourced from live autocomplete — see content/keywords.js.
+   * These sit high on the page rather than in a footer FAQ, because they are
+   * the objection that decides whether the rest of the page gets read.
+   */
+  aiExplainer: {
+    eyebrow: 'Straight answers',
+    heading: 'What the AI is, and what it is not',
+    sub: 'The most-searched questions about AI in accounting are not about features. They are about whether any of it can be trusted. Those deserve a direct answer.',
+  },
+
+  boundaries: {
+    heading: 'Where the automation stops',
+    sub: 'Four hard limits. They are deliberate, and they are why a person still signs off your month.',
+  },
   plan: {
     heading: 'One plan',
     name: site.pricing.softwarePlanName,
@@ -232,7 +286,7 @@ export const softwarePage = {
     },
     {
       q: 'Can I move my existing data in?',
-      a: 'Migration from a common ledger is normally straightforward: chart of accounts, opening balances, open invoices and open bills, with a defined cut-over date. We scope it before you commit and tell you plainly what will and will not carry over. [CONFIRM: supported migration sources.]',
+      a: 'Yes. QuickBooks, Xero, Zoho and Wave are supported directly: transactions, contacts, items and opening balances come across, and a dry run shows exactly what will land before anything is committed. If the result is not what you expected, it rolls back. We scope the cut-over with you first and tell you plainly what will and will not carry over.',
     },
   ],
 };
@@ -243,7 +297,6 @@ export const pricingPage = {
     title: 'Pricing: Bookkeeping & Software Plans',
     description:
       'Bookkeeping packages from $399 per month. SookhanBooks Pro at $99 per month with all Pro features. Advisory and management reporting quoted to scope.',
-    keywords: ['bookkeeping pricing', 'accounting software pricing', 'outsourced bookkeeping cost'],
   },
   h1: 'Pricing',
   promise: 'Three things to buy, priced separately, with no bundle you have to take to get one of them.',
@@ -312,7 +365,6 @@ export const aboutPage = {
     title: 'About Navin Sookhan | Navin Sookhan & Co.',
     description:
       'Navin Sookhan, Financial Consultant and Educator with 20+ years in finance. Bookkeeping, accounting, advisory and accounting software for businesses.',
-    keywords: ['Navin Sookhan', 'financial consultant', 'bookkeeping practice'],
   },
   h1: 'Navin Sookhan, Financial Consultant and Educator',
   promise: site.tagline,
@@ -363,7 +415,6 @@ export const howWeWork = {
     title: 'How We Work: Onboarding & Reporting',
     description:
       'Onboarding in four steps, written daily or weekly work updates, a fixed monthly reporting cadence, and named response times for every channel.',
-    keywords: ['bookkeeping onboarding', 'outsourced bookkeeping process', 'monthly reporting cadence'],
   },
   h1: 'How we work',
   promise: 'A fixed routine, written updates, and a date you can hold us to.',
@@ -437,7 +488,6 @@ export const faqPage = {
     title: 'Bookkeeping & Software FAQ | Navin Sookhan',
     description:
       'What bookkeeping includes, using SookhanBooks on its own, working with clients outside the US, getting started, data security and cancellation.',
-    keywords: ['bookkeeping faq', 'outsourced bookkeeping questions', 'accounting software faq'],
   },
   h1: 'Frequently asked questions',
   promise: 'Straight answers to the eight questions we are asked most.',
@@ -491,7 +541,6 @@ export const contactPage = {
     title: 'Contact & Book a Consultation | Navin Sookhan',
     description:
       'Book a consultation about bookkeeping, accounting, advisory or SookhanBooks software, or send us the details and we will reply with a written scope.',
-    keywords: ['book a consultation', 'contact bookkeeper', 'outsourced bookkeeping enquiry'],
   },
   h1: 'Book a consultation',
   promise: 'Tell us your transaction volume and what you need. You get a written scope and fee, not a sales call.',

@@ -39,7 +39,7 @@ export default function HowWeWorkPage() {
         <div className="mt-8 grid gap-8 lg:grid-cols-[1.15fr_1fr]">
           <Checklist items={howWeWork.updates.items} />
           <div className="overflow-hidden rounded-xl border border-line bg-white">
-            <p className="border-b border-line bg-brand-900 px-5 py-3 text-sm font-semibold text-white">
+            <p className="border-b border-line bg-night-900 px-5 py-3 text-sm font-semibold text-white">
               Example update format
             </p>
             <dl className="divide-y divide-line text-[0.9375rem]">

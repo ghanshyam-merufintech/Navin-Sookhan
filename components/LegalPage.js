@@ -11,7 +11,7 @@ export default function LegalPage({ page, trail }) {
           <Breadcrumbs trail={trail} />
           <p className="eyebrow">Legal</p>
           <h1 className="h1 mt-3">{page.h1}</h1>
-          <p className="mt-4 max-w-prose text-[1.0625rem] font-medium text-brand-700">
+          <p className="mt-4 max-w-prose text-[1.0625rem] font-medium text-ink">
             <Txt>{page.promise}</Txt>
           </p>
         </div>

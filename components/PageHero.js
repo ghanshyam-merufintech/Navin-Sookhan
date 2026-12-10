@@ -28,7 +28,7 @@ export default function PageHero({
               <Txt>{h1}</Txt>
             </h1>
             {promise ? (
-              <p className="mt-5 max-w-xl text-xl font-medium leading-snug text-brand-700 sm:text-[1.375rem]">
+              <p className="mt-5 max-w-xl text-xl font-medium leading-snug text-ink sm:text-[1.375rem]">
                 <Txt>{promise}</Txt>
               </p>
             ) : null}

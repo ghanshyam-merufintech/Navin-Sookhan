@@ -21,6 +21,7 @@
     *::after {
       animation-duration: 0.01ms !important;
       transition-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
     }
   }
 
@@ -29,11 +30,13 @@
     font-feature-settings: 'kern' 1, 'liga' 1;
   }
 
-  /* Visible focus for keyboard users on every interactive element (WCAG 2.4.7). */
+  /* Visible focus for keyboard users on every interactive element (WCAG 2.4.7).
+     Orange rather than blue so it reads as brand, and it holds 3:1 against
+     both the white and the #0E1318 surfaces. */
   :focus-visible {
-    outline: 3px solid #1b5fbf;
+    outline: 3px solid #f57318;
     outline-offset: 2px;
-    border-radius: 2px;
+    border-radius: 3px;
   }
 
   h1,
@@ -51,8 +54,16 @@
 }
 
 @layer components {
+  /* Full-bleed layout: content spans the whole viewport width rather than
+     sitting in a centred 75rem column. Padding scales up with the viewport
+     so text never runs into the window edge.
+
+     Readability is protected separately, not by the container: long-form
+     copy uses `max-w-prose` (44rem) and grids get more columns as width
+     allows, so a 2560px monitor shows more columns rather than one
+     200-character line. */
   .wrap {
-    @apply mx-auto w-full max-w-content px-5 sm:px-6 lg:px-8;
+    @apply mx-auto w-full px-5 sm:px-8 lg:px-12 xl:px-16 2xl:px-24;
   }
 
   .section {
@@ -60,15 +71,15 @@
   }
 
   .eyebrow {
-    @apply text-xs font-semibold uppercase tracking-[0.14em] text-brand-600;
+    @apply text-xs font-semibold uppercase tracking-[0.14em] text-ember-700;
   }
 
   .h1 {
-    @apply text-3xl font-semibold leading-[1.1] tracking-tight sm:text-4xl lg:text-[3.25rem];
+    @apply text-[2.125rem] font-semibold leading-[1.08] tracking-tight sm:text-5xl lg:text-[3.5rem];
   }
 
   .h2 {
-    @apply text-2xl font-semibold leading-tight tracking-tight sm:text-3xl lg:text-[2.125rem];
+    @apply text-[1.75rem] font-semibold leading-tight tracking-tight sm:text-3xl lg:text-[2.25rem];
   }
 
   .h3 {
@@ -83,30 +94,74 @@
     @apply leading-relaxed text-ink-muted;
   }
 
+  /* ---------------------------------------------------------------- buttons */
+
   .btn {
     @apply inline-flex min-h-[2.875rem] items-center justify-center gap-2 rounded-lg px-5 py-3
-      text-[0.9375rem] font-semibold leading-none transition-colors duration-150;
+      text-[0.9375rem] font-semibold leading-none transition
+      duration-150 ease-out;
   }
 
   .btn-primary {
-    @apply btn bg-accent text-white hover:bg-accent-dark;
+    @apply btn bg-grad-ember text-white shadow-[0_6px_20px_-8px_rgba(245,115,24,0.7)]
+      hover:brightness-[1.07] active:brightness-95;
   }
 
   .btn-secondary {
-    @apply btn border border-brand-200 bg-white text-brand-700 hover:border-brand-400 hover:bg-brand-50;
+    @apply btn border border-line bg-white text-ink hover:border-ember-300 hover:bg-ember-50;
   }
 
   .btn-ghost {
-    @apply btn text-brand-700 underline decoration-brand-200 decoration-2 underline-offset-4 hover:decoration-brand-500;
+    @apply btn text-ember-700 underline decoration-ember-200 decoration-2 underline-offset-4
+      hover:decoration-ember-500;
   }
+
+  /* ------------------------------------------------------------------ cards */
 
   .card {
     @apply rounded-xl border border-line bg-white p-6 shadow-card;
   }
 
+  /* Bento tile. Spans are set per-instance; this is the shared skin. */
+  .tile {
+    @apply relative overflow-hidden rounded-2xl border border-line bg-white p-6 shadow-card
+      transition duration-200 hover:-translate-y-0.5 hover:border-ember-200 hover:shadow-lift;
+  }
+
+  /* Focal tile. Warm tint rather than a different structure, so the grid
+     still reads as one family. */
+  .tile-accent {
+    @apply tile border-ember-200 bg-gradient-to-br from-ember-50 via-white to-white;
+  }
+
+  /* ----------------------------------------------------------------- accent */
+
+  .grad-text {
+    @apply bg-grad-ember bg-clip-text text-transparent;
+  }
+
+  /* Small pill marking a surface the AI actually drives. */
+  .chip-ai {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-signal-500/30
+      bg-signal-400/10 px-2.5 py-1 text-[0.6875rem] font-semibold uppercase
+      tracking-[0.1em] text-signal-700;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-ember-200
+      bg-ember-50 px-2.5 py-1 text-[0.6875rem] font-semibold uppercase
+      tracking-[0.1em] text-ember-700;
+  }
+
+  .chip-light {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-ember-200
+      bg-ember-50 px-2.5 py-1 text-[0.6875rem] font-semibold uppercase
+      tracking-[0.1em] text-ember-700;
+  }
+
   .link-inline {
-    @apply font-medium text-accent underline decoration-brand-200 decoration-2 underline-offset-4
-      hover:decoration-accent;
+    @apply font-medium text-ember-700 underline decoration-ember-200 decoration-2 underline-offset-4
+      hover:decoration-ember-500;
   }
 
   /* Visible placeholder token. Anything unconfirmed is marked, not hidden. */
@@ -117,5 +172,27 @@
   .skip-link {
     @apply sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100]
       focus:rounded-lg focus:bg-ink focus:px-4 focus:py-3 focus:text-white;
+  }
+}
+
+@layer utilities {
+  /* Soft radial washes behind hero and feature sections. Decorative only,
+     and deliberately faint: on white, anything stronger than this starts to
+     tint the body text's background and hurt contrast. */
+  .wash-ember {
+    background-image: radial-gradient(58rem 30rem at 12% -15%, rgba(255, 144, 64, 0.13), transparent 68%);
+  }
+
+  .wash-signal {
+    background-image: radial-gradient(44rem 24rem at 92% -5%, rgba(34, 184, 224, 0.1), transparent 68%);
+  }
+
+  /* Faint grid, used behind feature sections to read as a product surface. */
+  .grid-faint {
+    background-image: linear-gradient(rgba(11, 18, 24, 0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(11, 18, 24, 0.035) 1px, transparent 1px);
+    background-size: 56px 56px;
+    -webkit-mask-image: radial-gradient(70% 60% at 50% 0%, #000 0%, transparent 75%);
+    mask-image: radial-gradient(70% 60% at 50% 0%, #000 0%, transparent 75%);
   }
 }

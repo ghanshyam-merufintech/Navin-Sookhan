@@ -22,7 +22,7 @@ export default function ContactPageView() {
           <Breadcrumbs trail={trail} />
           <p className="eyebrow">Contact</p>
           <h1 className="h1 mt-3 max-w-3xl">{contactPage.h1}</h1>
-          <p className="mt-5 max-w-2xl text-xl font-medium leading-snug text-brand-700">{contactPage.promise}</p>
+          <p className="mt-5 max-w-2xl text-xl font-medium leading-snug text-ink">{contactPage.promise}</p>
           <p className="body mt-5 max-w-2xl text-[1.0625rem]">{contactPage.intro}</p>
         </div>
       </section>
@@ -36,9 +36,9 @@ export default function ContactPageView() {
             <div>
               <h2 className="h3">{contactPage.booking.heading}</h2>
               <p className="body mt-2 text-[0.9375rem]">{contactPage.booking.body}</p>
-              <div className="mt-4 flex min-h-[18rem] flex-col items-center justify-center gap-2 rounded-xl border-2 border-dashed border-brand-300 bg-brand-50 p-6 text-center">
-                <p className="text-sm font-semibold text-brand-800">Calendar embed</p>
-                <p className="text-xs leading-relaxed text-brand-700">
+              <div className="mt-4 flex min-h-[18rem] flex-col items-center justify-center gap-2 rounded-xl border-2 border-dashed border-ember-300 bg-surface p-6 text-center">
+                <p className="text-sm font-semibold text-ink">Calendar embed</p>
+                <p className="text-xs leading-relaxed text-ink">
                   Drop the booking iframe or script here.
                   <br />
                   <span className="ph">{site.links.calendar}</span>

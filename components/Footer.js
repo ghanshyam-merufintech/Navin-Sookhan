@@ -6,11 +6,11 @@ import Logo from './Logo.js';
 function FooterList({ heading, items }) {
   return (
     <div>
-      <h2 className="text-xs font-semibold uppercase tracking-[0.14em] text-brand-200">{heading}</h2>
+      <h2 className="text-xs font-semibold uppercase tracking-[0.14em] text-night-200">{heading}</h2>
       <ul className="mt-4 space-y-2.5">
         {items.map((item) => (
           <li key={item.href}>
-            <Link href={item.href} className="text-[0.9375rem] text-brand-100 hover:text-white hover:underline">
+            <Link href={item.href} className="text-[0.9375rem] text-night-200 hover:text-white hover:underline">
               {item.label}
             </Link>
           </li>
@@ -23,7 +23,7 @@ function FooterList({ heading, items }) {
 export default function Footer() {
   const { address } = site.contact;
   return (
-    <footer className="bg-brand-900 pb-28 pt-14 text-white sm:pb-14 lg:pt-20">
+    <footer className="bg-night-900 pb-28 pt-14 text-white sm:pb-14 lg:pt-20">
       <div className="wrap">
         <div className="grid gap-10 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div>
@@ -31,9 +31,9 @@ export default function Footer() {
               <Logo className="h-9 w-9" />
               <span className="font-semibold tracking-tight">{site.brand}</span>
             </Link>
-            <p className="mt-4 max-w-xs text-[0.9375rem] leading-relaxed text-brand-100">{site.coreMessage}</p>
+            <p className="mt-4 max-w-xs text-[0.9375rem] leading-relaxed text-night-200">{site.coreMessage}</p>
 
-            <address className="mt-6 space-y-1.5 text-[0.9375rem] not-italic text-brand-100">
+            <address className="mt-6 space-y-1.5 text-[0.9375rem] not-italic text-night-200">
               <div>
                 <a href={`mailto:${site.contact.email}`} className="hover:text-white hover:underline">
                   <Txt>{site.contact.email}</Txt>
@@ -68,7 +68,7 @@ export default function Footer() {
                       <a
                         href={s.href}
                         rel="noopener"
-                        className="text-sm text-brand-200 underline decoration-brand-700 underline-offset-4 hover:text-white"
+                        className="text-sm text-night-200 underline decoration-ember-700 underline-offset-4 hover:text-white"
                       >
                         {s.label}
                       </a>
@@ -83,11 +83,11 @@ export default function Footer() {
           <FooterList heading="Legal" items={nav.footerLegal} />
         </div>
 
-        <div className="mt-12 border-t border-brand-800 pt-8">
-          <p className="max-w-3xl text-[0.8125rem] leading-relaxed text-brand-200">
+        <div className="mt-12 border-t border-line-dark pt-8">
+          <p className="max-w-3xl text-[0.8125rem] leading-relaxed text-night-200">
             <Txt>{disclaimer}</Txt>
           </p>
-          <div className="mt-6 flex flex-col gap-2 text-[0.8125rem] text-brand-300 sm:flex-row sm:items-center sm:justify-between">
+          <div className="mt-6 flex flex-col gap-2 text-[0.8125rem] text-night-300 sm:flex-row sm:items-center sm:justify-between">
             {/* The registered entity name is dropped from the line until it is
                 supplied, rather than rendered as a placeholder. */}
             <p>

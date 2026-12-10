@@ -54,15 +54,14 @@ Anything in [SQUARE BRACKETS] is an unconfirmed placeholder. It renders highligh
 | Field | Value |
 | --- | --- |
 | URL | `/` |
-| Title (50 chars) | Bookkeeping, Accounting & Advisory | Navin Sookhan |
-| Meta description (151 chars) | Bookkeeping, accounting, financial advisory and your own accounting software in one place. Bookkeeping from $399 per month. Pro software $99 per month. |
-| Target keywords | bookkeeping services; outsourced bookkeeping; accounting software for small business; financial advisory for small business |
+| Title (52 chars) | AI Accounting Software & Bookkeeping | Navin Sookhan |
+| Meta description (147 chars) | AI accounting software with a real bookkeeper behind it. SookhanBooks from $99 a month, bookkeeping from $399. Reviewed and signed off by a person. |
 
 ### Hero
 
-- H1: Your books, your cash flow and your growth plan, handled in one place.
-- Sub-headline: Bookkeeping, accounting, financial advisory and your own accounting software, all under one roof.
-- Primary CTA: "Sign Up for Accounting Software" → [SIGN_UP_URL] (sign-up link, not a trial)
+- H1: SookhanBooks: AI accounting software, with a real bookkeeper behind it.
+- Sub-headline: The software reads your bills, matches your bank lines and categorizes as it goes. We review what it did, close your month and sign it off. You get the speed of automation without having to trust it blindly.
+- Primary CTA: "Sign Up for SookhanBooks" → [SIGN_UP_URL] (sign-up link, not a trial)
 - Secondary CTA: "Book a Consultation" → /contact/
 - Note under CTAs: SookhanBooks Pro is $99 per month. Bookkeeping packages start from $399 per month.
 
@@ -146,7 +145,6 @@ Book a consultation and we will talk through your transaction volume, your accou
 | URL | `/services/` |
 | Title (49 chars) | Accounting & Bookkeeping Services | Navin Sookhan |
 | Meta description (154 chars) | Bookkeeping, accounting and monthly management reports, financial advisory, and investment and wealth planning support for small and mid-sized businesses. |
-| Target keywords | bookkeeping services; monthly management reports; financial advisory for small business |
 
 - H1: Services
 - Promise: Four services, one ledger, one point of contact.
@@ -169,7 +167,6 @@ Each service below works on its own. Together they remove the handovers: the boo
 | URL | `/services/bookkeeping/` |
 | Title (47 chars) | Outsourced Bookkeeping Services | Navin Sookhan |
 | Meta description (142 chars) | Outsourced bookkeeping: weekly categorization, bank reconciliation, payables and receivables, and a clean general ledger. From $399 per month. |
-| Target keywords | bookkeeping services; outsourced bookkeeping; bank reconciliation services; accounts payable processing |
 
 - H1: Bookkeeping services
 - One-line promise: Accurate, up-to-date books, every month, without the backlog.
@@ -238,7 +235,6 @@ We are, for the coding decisions we make. We correct them and tell you what chan
 | URL | `/services/accounting-and-management-reports/` |
 | Title (39 chars) | Monthly Management Reports & Accounting |
 | Meta description (146 chars) | Month-end close, profit and loss, balance sheet and cash flow, plus a monthly management report with KPIs, budget variance and written commentary. |
-| Target keywords | monthly management reports; month-end close; management accounts; accounting for small business |
 
 - H1: Accounting and monthly management reports
 - One-line promise: Close your month in days, not weeks, and see the numbers that matter.
@@ -295,7 +291,6 @@ Then variance reporting starts with prior periods rather than a budget, which st
 | URL | `/services/financial-advisory/` |
 | Title (37 chars) | Financial Advisory for Small Business |
 | Meta description (151 chars) | Cash flow management, 13-week forecasting, budgeting, scenario models and business planning for small businesses, built on your own accounting records. |
-| Target keywords | financial advisory for small business; cash flow forecasting; budgeting; financial forecasting |
 
 - H1: Financial advisory
 - One-line promise: Decisions backed by real numbers, not guesses.
@@ -351,7 +346,6 @@ For cash-focused engagements, a short weekly review works best. For budget and p
 | URL | `/services/investment-and-wealth-planning/` |
 | Title (36 chars) | Investment & Wealth Planning Support |
 | Meta description (151 chars) | Planning support for business and personal surplus cash: a goal-based framework, documented decisions, and referral to a licensed adviser where needed. |
-| Target keywords | investment planning; wealth planning; goal based planning; surplus cash planning |
 
 - H1: Investment and wealth planning
 - One-line promise: A clear plan for business and personal surplus cash.
@@ -404,25 +398,28 @@ Directly. Surplus is whatever remains after working capital, committed spend and
 | Field | Value |
 | --- | --- |
 | URL | `/accounting-software/` |
-| Title (48 chars) | SookhanBooks Accounting Software | Navin Sookhan |
-| Meta description (152 chars) | Your own accounting software. One plan: SookhanBooks Pro at $99 per month, with all Pro features included. Sign up, or book a demo and we will show you. |
-| Target keywords | accounting software for small business; AI accounting software; bookkeeping software |
+| Title (57 chars) | AI Bookkeeping Software for Small Business | SookhanBooks |
+| Meta description (150 chars) | AI bookkeeping software for small business: bills read, bank lines matched, books kept current. SookhanBooks Pro is $99 a month, reviewed by a person. |
 
-- H1: SookhanBooks accounting software
+- H1: AI bookkeeping software for small business
 - Positioning: Your own accounting software, under the Navin Sookhan & Co. banner.
 
-SookhanBooks is AI-native finance automation for small and mid-sized businesses. It handles the mechanical work, connecting accounts, coding transactions, chasing bills and producing reports, so the time you pay for goes into judgement rather than data entry. You can run it yourself, or have our team run it for you.
+SookhanBooks reads your bills, matches your bank lines and categorizes as it goes, so the books stay close to current instead of being rebuilt at month end. The automation handles the mechanical work. The judgement — what the numbers mean and what to do about them — stays with people. You can run it yourself, or have our team run it for you.
 
-### What is included in Pro
+### What the software does
 
-_The feature list below is a placeholder pending confirmation from the SookhanBooks product team. Items marked [CONFIRM] must be verified before launch._
+_Every capability below is a real feature of the platform, listed in content/software.js with its provenance. Nothing here is aspirational._
 
-- **Automated bank feeds** — Connected accounts pull transactions in without manual imports. [CONFIRM]
-- **AI-assisted categorization** — Transactions are coded against your chart of accounts, with suggestions you can accept or change. [CONFIRM]
-- **Invoicing** — Raise, send and track invoices, and see what is outstanding. [CONFIRM]
-- **Bill management** — Capture bills, code them, route them for approval and track payment. [CONFIRM]
-- **Reconciliation** — Match transactions against statements and clear differences. [CONFIRM]
-- **Reporting** — Profit and loss, balance sheet, cash flow and the reports built on them. [CONFIRM]
+- **AI agent you instruct in plain English** — SookhanBooks takes instructions the way you would give them to a person. Ask it to raise an invoice, record a bill or file a receipt, and it carries the task through from capture to posting.
+- **Automatic bank reconciliation** — Connect the accounts and the system proposes the matches. You review exceptions rather than working line by line through a statement.
+- **Read-only bank and card feeds** — Accounts connect through Plaid, the same infrastructure most US banking apps use. The connection is read-only: the software can see transactions and cannot move money.
+- **AI bill capture, matching and approvals** — Photograph or forward a bill and the line items are extracted, matched against what you already hold, and put in front of you with a recommendation.
+- **Receipt capture by email and photo** — Forward a receipt by email or photograph it on a phone. It is read, filed against the right account and waiting when the month closes.
+- **P&L, balance sheet, cash flow and budget vs actual** — Because the books stay close to real time, the monthly pack is produced rather than rebuilt. Budget against actual sits alongside it.
+- **Cash flow forecasting with scenarios** — A rolling forecast built from what is actually in the ledger, with best, base and worst cases you can hold side by side.
+- **US sales tax, nexus alerts and 1099 e-filing** — The US obligations that catch growing businesses out are tracked as part of the books rather than discovered in January.
+- **Duplicate and miscoding detection** — Duplicate entries, miscodings and the small inconsistencies that turn into a long clean-up are flagged as they appear.
+- **Migration from QuickBooks, Xero, Zoho and Wave** — Transactions, contacts, items and opening balances come over from your existing system. A dry run shows exactly what will land before anything is committed.
 
 ### Plan: SookhanBooks Pro
 
@@ -453,7 +450,7 @@ SookhanBooks is our product, supplied and supported by us, and it runs on infras
 
 **Q. Can I move my existing data in?**
 
-Migration from a common ledger is normally straightforward: chart of accounts, opening balances, open invoices and open bills, with a defined cut-over date. We scope it before you commit and tell you plainly what will and will not carry over. [CONFIRM: supported migration sources.]
+Yes. QuickBooks, Xero, Zoho and Wave are supported directly: transactions, contacts, items and opening balances come across, and a dry run shows exactly what will land before anything is committed. If the result is not what you expected, it rolls back. We scope the cut-over with you first and tell you plainly what will and will not carry over.
 
 ---
 
@@ -464,7 +461,6 @@ Migration from a common ledger is normally straightforward: chart of accounts, o
 | URL | `/pricing/` |
 | Title (37 chars) | Pricing: Bookkeeping & Software Plans |
 | Meta description (149 chars) | Bookkeeping packages from $399 per month. SookhanBooks Pro at $99 per month with all Pro features. Advisory and management reporting quoted to scope. |
-| Target keywords | bookkeeping pricing; accounting software pricing; outsourced bookkeeping cost |
 
 - H1: Pricing
 - Promise: Three things to buy, priced separately, with no bundle you have to take to get one of them.
@@ -528,7 +524,6 @@ Prices exclude taxes where applicable.  All prices in USD.
 | URL | `/about/` |
 | Title (41 chars) | About Navin Sookhan | Navin Sookhan & Co. |
 | Meta description (149 chars) | Navin Sookhan, Financial Consultant and Educator with 20+ years in finance. Bookkeeping, accounting, advisory and accounting software for businesses. |
-| Target keywords | Navin Sookhan; financial consultant; bookkeeping practice |
 
 - H1: Navin Sookhan, Financial Consultant and Educator
 - Standfirst: One partner for your books, your numbers and your growth.
@@ -570,7 +565,6 @@ Currently the photo from the existing Canva site (535x799). Replace with a highe
 | URL | `/how-we-work/` |
 | Title (35 chars) | How We Work: Onboarding & Reporting |
 | Meta description (142 chars) | Onboarding in four steps, written daily or weekly work updates, a fixed monthly reporting cadence, and named response times for every channel. |
-| Target keywords | bookkeeping onboarding; outsourced bookkeeping process; monthly reporting cadence |
 
 - H1: How we work
 - Promise: A fixed routine, written updates, and a date you can hold us to.
@@ -617,7 +611,6 @@ Working hours: [BUSINESS HOURS]
 | URL | `/faq/` |
 | Title (42 chars) | Bookkeeping & Software FAQ | Navin Sookhan |
 | Meta description (143 chars) | What bookkeeping includes, using SookhanBooks on its own, working with clients outside the US, getting started, data security and cancellation. |
-| Target keywords | bookkeeping faq; outsourced bookkeeping questions; accounting software faq |
 
 - H1: Frequently asked questions
 - Promise: Straight answers to the eight questions we are asked most.
@@ -663,7 +656,6 @@ Yes. [CONFIRM: notice period, e.g. 30 days written notice.] On cancellation we b
 | URL | `/contact/` |
 | Title (45 chars) | Contact & Book a Consultation | Navin Sookhan |
 | Meta description (148 chars) | Book a consultation about bookkeeping, accounting, advisory or SookhanBooks software, or send us the details and we will reply with a written scope. |
-| Target keywords | book a consultation; contact bookkeeper; outsourced bookkeeping enquiry |
 
 - H1: Book a consultation
 - Promise: Tell us your transaction volume and what you need. You get a written scope and fee, not a sales call.

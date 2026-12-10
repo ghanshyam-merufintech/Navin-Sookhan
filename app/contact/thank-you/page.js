@@ -12,7 +12,7 @@ export default function ThankYouPage() {
     <>
       <section className="border-b border-line bg-surface pb-12 pt-12 sm:pb-16 sm:pt-16">
         <div className="wrap max-w-prose text-center">
-          <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-brand-600">
+          <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-ember-600">
             <svg
               viewBox="0 0 24 24"
               aria-hidden="true"
@@ -27,7 +27,7 @@ export default function ThankYouPage() {
             </svg>
           </span>
           <h1 className="h1 mt-6 text-balance">{thankYouPage.h1}</h1>
-          <p className="mt-5 text-xl font-medium leading-snug text-brand-700">
+          <p className="mt-5 text-xl font-medium leading-snug text-ink">
             <Txt>{thankYouPage.promise}</Txt>
           </p>
           <p className="mt-5 text-[0.9375rem] text-ink-muted">
