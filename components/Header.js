@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { site, nav } from '../content/site.js';
 import { Btn } from './ui.js';
-import Logo from './Logo.js';
+import { LogoLockup } from './Logo.js';
 
 export default function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -50,10 +50,7 @@ export default function Header() {
     <header className="sticky top-0 z-50 border-b border-line bg-white">
       <div className="wrap flex h-[var(--header-h)] items-center justify-between gap-4">
         <Link href="/" className="flex items-center gap-2.5" aria-label={`${site.brand} — home`}>
-          <Logo className="h-8 w-8" />
-          <span className="text-[0.9375rem] font-semibold leading-tight tracking-tight text-ink sm:text-base">
-            {site.brand}
-          </span>
+          <LogoLockup className="h-8 sm:h-9" />
         </Link>
 
         {/* Desktop navigation */}

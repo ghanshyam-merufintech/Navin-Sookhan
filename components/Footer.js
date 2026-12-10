@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { site, nav, disclaimer, lastReviewed } from '../content/site.js';
 import { Txt, isPlaceholder } from './ui.js';
-import Logo from './Logo.js';
+import { LogoLockup } from './Logo.js';
 
 function FooterList({ heading, items }) {
   return (
@@ -28,8 +28,7 @@ export default function Footer() {
         <div className="grid gap-10 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div>
             <Link href="/" className="flex items-center gap-2.5" aria-label={`${site.brand} — home`}>
-              <Logo className="h-9 w-9" />
-              <span className="font-semibold tracking-tight">{site.brand}</span>
+              <LogoLockup className="h-10" variant="light" />
             </Link>
             <p className="mt-4 max-w-xs text-[0.9375rem] leading-relaxed text-night-200">{site.coreMessage}</p>
 

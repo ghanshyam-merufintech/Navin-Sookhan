@@ -27,18 +27,29 @@ const trail = [
 ];
 
 /**
- * The product mark. A real logo asset only, never a typed wordmark. The asset
- * has not been supplied, so a marked slot renders instead.
+ * The product lockup. A real logo asset only, never a typed wordmark.
+ * Supplied 10 December 2026; the placeholder branch below is kept so the
+ * page still degrades honestly if the asset is ever removed.
  */
 function SoftwareLogo() {
   if (software.logo.present) {
     // eslint-disable-next-line @next/next/no-img-element
-    return <img src={software.logo.path} alt={software.logo.alt} width="180" height="40" loading="lazy" />;
+    return (
+      <img
+        src={software.logo.path}
+        alt={software.logo.alt}
+        width={software.logo.width}
+        height={software.logo.height}
+        loading="lazy"
+        decoding="async"
+        className="h-auto w-full max-w-[17rem]"
+      />
+    );
   }
   return (
     <ImagePlaceholder
       label="SookhanBooks logo"
-      note="Supply the SVG and drop it at /public/brand/sookhanbooks-logo.svg. Do not substitute a typed wordmark."
+      note="Regenerate the brand assets with scripts/make-brand-assets.py. Do not substitute a typed wordmark."
       ratio="aspect-[5/1]"
       className="max-w-xs"
     />

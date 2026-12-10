@@ -55,11 +55,27 @@ module.exports = {
           200: '#FFC9A5',
           300: '#FFAD73',
           400: '#FF9040', // Canva exact — dark surfaces and decoration only
-          500: '#F57318',
+          500: '#F68712', // exact orange from the supplied SookhanBooks logo
           600: '#D25A09',
           700: '#A8450A', // 5.9:1 on white — the only orange for body text
           800: '#7E340A',
           900: '#5C2708',
+        },
+
+        /*
+         * The other two colours in the supplied SookhanBooks logo. Available
+         * as tokens so anything placed next to the mark can match it exactly,
+         * rather than being eyeballed. Not yet applied across the site — that
+         * is a design decision, not a tidy-up.
+         */
+        leaf: {
+          300: '#7ED957', // the light green inside the $ device
+          500: '#4DBD15', // the dominant green of the front banknote
+          700: '#2F7A08', // darkened for text on white (AA)
+        },
+        indigo: {
+          500: '#2E3192', // the wordmark colour
+          700: '#232573',
         },
 
         // AI-specific accent. Not from Canva; marks machine-driven surfaces.

@@ -26,7 +26,9 @@ INK = (11, 18, 24)
 INK_MUTED = (68, 82, 94)
 INK_SOFT = (107, 122, 135)
 EMBER_400 = (255, 144, 64)
+BRAND_ORANGE = (246, 135, 18)   # #F68712, read from the supplied logo
 EMBER_500 = (245, 115, 24)
+EMBER_600 = (210, 90, 9)
 EMBER_700 = (168, 69, 10)
 SIGNAL_400 = (86, 212, 245)
 LINE = (226, 232, 238)
@@ -92,18 +94,28 @@ def main():
 
     d = ImageDraw.Draw(img)
 
-    # Brand mark: three ascending bars, matching components/Logo.js.
-    x0, y0 = 72, 70
-    for i, (bh, col) in enumerate(((16, EMBER_700), (26, EMBER_500), (36, EMBER_400))):
-        d.rounded_rectangle([x0 + i * 15, y0 + (36 - bh), x0 + i * 15 + 10, y0 + 36], radius=3, fill=col)
+    # Real brand mark, composited from the generated asset rather than
+    # redrawn here — one source of truth, so the card cannot drift from
+    # the favicon and the header.
+    x0, y0 = 72, 62
+    mark_path = ROOT / "public" / "brand" / "sookhanbooks-mark.png"
+    mark_w = 0
+    if mark_path.exists():
+        mark = Image.open(mark_path).convert("RGBA")
+        side = 58
+        mark = mark.resize((side, side), Image.LANCZOS)
+        img.paste(mark, (x0, y0), mark)
+        mark_w = side + 16
+    else:
+        print(f"WARNING: {mark_path} missing — run scripts/make-brand-assets.py")
 
-    d.text((x0 + 60, y0 + 8), BRAND, font=font(SEMI, 25), fill=INK)
+    d.text((x0 + mark_w, y0 + 16), BRAND, font=font(SEMI, 25), fill=INK)
 
     # Headline.
     d.multiline_text((72, 196), HEADLINE, font=font(BOLD, 62), fill=INK, spacing=16)
 
     # Accent rule.
-    d.rounded_rectangle([72, 452, 182, 458], radius=3, fill=EMBER_500)
+    d.rounded_rectangle([72, 452, 182, 458], radius=3, fill=BRAND_ORANGE)
 
     # Footer line.
     d.text((72, 486), FOOTER, font=font(REG, 25), fill=INK_MUTED)

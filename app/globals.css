@@ -34,7 +34,7 @@
      Orange rather than blue so it reads as brand, and it holds 3:1 against
      both the white and the #0E1318 surfaces. */
   :focus-visible {
-    outline: 3px solid #f57318;
+    outline: 3px solid #f68712;
     outline-offset: 2px;
     border-radius: 3px;
   }

@@ -28,7 +28,9 @@ export const metadata = {
 export const viewport = {
   width: 'device-width',
   initialScale: 1,
-  themeColor: '#103C69',
+  // Browser UI tint on mobile. The logo's indigo, so the chrome around the
+  // page matches the wordmark rather than the old blue palette.
+  themeColor: '#2E3192',
 };
 
 export default function RootLayout({ children }) {
