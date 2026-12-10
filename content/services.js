@@ -17,7 +17,7 @@ export const services = [
     seo: {
       title: 'Outsourced Bookkeeping Services | Navin Sookhan',
       description:
-        'Outsourced bookkeeping: weekly categorization, bank reconciliation, payables and receivables, and a clean general ledger. From $3.99 per month.',
+        'Outsourced bookkeeping: weekly categorization, bank reconciliation, payables and receivables, and a clean general ledger. From $399 per month.',
       keywords: ['bookkeeping services', 'outsourced bookkeeping', 'bank reconciliation services', 'accounts payable processing'],
     },
     h1: 'Bookkeeping services',

@@ -47,7 +47,7 @@ const descs = allSeo.map(([, s]) => s.description);
 check(new Set(descs).size === descs.length, 'All meta descriptions are unique');
 
 // --- 2. Pricing rules ----------------------------------------------------
-check(site.pricing.bookkeepingFromLabel === '$3.99 per month', 'Bookkeeping reads "$3.99 per month"');
+check(site.pricing.bookkeepingFromLabel === '$399 per month', 'Bookkeeping reads "$399 per month"');
 check(site.pricing.softwarePriceLabel === '$99 per month', 'Pro reads "$99 per month"');
 check(site.currency === 'USD' && site.market === 'United States', 'Market and currency are consistent (United States / USD)');
 

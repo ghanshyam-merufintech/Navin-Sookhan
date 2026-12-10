@@ -43,7 +43,7 @@ with **USD** pricing and US English. The phone number on the existing site,
 
 These cannot both be right, and the answer changes real things:
 
-- **Currency.** The brief's own rule says non-US markets show local currency only, never USD, with a struck-through standard price and a link to the country pricing page on hellobooks.ai. Right now the site shows $3.99 and $99 in USD throughout.
+- **Currency.** The brief's own rule says non-US markets show local currency only, never USD, with a struck-through standard price and a link to the country pricing page on hellobooks.ai. Right now the site shows $399 and $99 in USD throughout.
 - **Spelling.** Trinidad and Tobago uses British spelling. I converted the copy to US forms, and `npm run check` now fails on British ones. One line in that script reverses it.
 - **Sales tax.** The bookkeeping page says "sales tax". In Trinidad and Tobago it is VAT.
 - **Legal pages.** The privacy policy is drafted around US state privacy laws (California, Colorado, Connecticut, Virginia). If the practice is in Trinidad and Tobago, it is the Data Protection Act that applies, and that section needs rewriting rather than editing.
@@ -114,8 +114,8 @@ hero eyebrow, the About standfirst, the Organization schema and the OG image alt
 
 ### Commercial
 
-1. **Bookkeeping package names and limits.** `$3.99 per month` is the only confirmed price. I need three package names, their prices, monthly transaction limits, connected-account limits, and which of payables, receivables, payroll journals and sales tax sits in each. The comparison table is built and placeholder-filled; it is purely data entry once you decide.
-2. **Is $3.99 per month correct?** I have rendered it exactly as the brief specified. For context: at that price a bookkeeping package is an order of magnitude below the US market for human-delivered bookkeeping, which raises the obvious question of whether it is a software-bundled entry tier, a promotional price, or a figure that should read differently. It appears in six places on the site and in the meta description, so if it is wrong it is better corrected before launch than after.
+1. **Bookkeeping package names and limits.** `$399 per month` is the only confirmed price. I need three package names, their prices, monthly transaction limits, connected-account limits, and which of payables, receivables, payroll journals and sales tax sits in each. The comparison table is built and placeholder-filled; it is purely data entry once you decide.
+2. ~~**Is $3.99 per month correct?**~~ **Resolved 10 December 2026: corrected to $399 per month.** The brief said $3.99, which was an order of magnitude below the market for human-delivered bookkeeping. It now reads `$399 per month` everywhere, including the meta descriptions and the schema `priceRange`. Still needed: the prices for packages 2 and 3, which remain placeholders.
 3. **Historical clean-up pricing.** I have described it as quoted separately as a one-off. Confirm.
 4. **Cancellation and notice.** The brief marked "cancel anytime" as `[CONFIRM]`. I need the notice period for services and the cancellation and refund terms for the software subscription, which bills separately.
 5. **"No long-term contract"** appears in the "included in every plan" list, marked. True?
@@ -179,6 +179,6 @@ and in whichever state's law applies, must review all three. Specifically:
 ## Things I would push back on
 
 1. **The trust strip has no client numbers in it.** It now reads 20+ years, 4 services, 1 ledger — all true, none of them social proof. A real client count or a named industry list would do more work there. If you give me either, it goes straight in.
-2. **$3.99 per month.** See question 2. I have rendered it exactly as specified, but it reads as a software price rather than a service price, and the page says "bookkeeping packages from $3.99 per month" directly above a description of human work.
+2. **Bookkeeping package 2 and 3 prices are still placeholders.** The entry price is now $399 per month, but the comparison table shows [PRICE] for the other two tiers, which makes the "from" framing hard to read. Three real prices would make that page land.
 3. **Four services plus a software product is a lot for one practice to claim.** The copy handles it by making the ledger the connecting thread, which is the strongest available argument. But the About page is where a reader decides whether to believe it, and that page currently has no facts in it. It is the highest-leverage thing on this list.
 4. **One testimonial you can actually publish** would do more than all three sample cards. The samples are there so the layout can be signed off, not so the site can launch with them. They are tagged for exactly that reason, and the tags must not be quietly deleted without the quotes being replaced.

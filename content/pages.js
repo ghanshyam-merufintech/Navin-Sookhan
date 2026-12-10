@@ -11,7 +11,7 @@ export const home = {
   seo: {
     title: 'Bookkeeping, Accounting & Advisory | Navin Sookhan',
     description:
-      'Bookkeeping, accounting, financial advisory and your own accounting software in one place. Bookkeeping from $3.99 per month. Pro software $99 per month.',
+      'Bookkeeping, accounting, financial advisory and your own accounting software in one place. Bookkeeping from $399 per month. Pro software $99 per month.',
     keywords: [
       'bookkeeping services',
       'outsourced bookkeeping',
@@ -242,7 +242,7 @@ export const pricingPage = {
   seo: {
     title: 'Pricing: Bookkeeping & Software Plans',
     description:
-      'Bookkeeping packages from $3.99 per month. HelloBooks.ai Pro at $99 per month with all Pro features. Advisory and management reporting quoted to scope.',
+      'Bookkeeping packages from $399 per month. HelloBooks.ai Pro at $99 per month with all Pro features. Advisory and management reporting quoted to scope.',
     keywords: ['bookkeeping pricing', 'accounting software pricing', 'outsourced bookkeeping cost'],
   },
   h1: 'Pricing',
@@ -252,7 +252,7 @@ export const pricingPage = {
   bookkeeping: {
     heading: 'Bookkeeping packages',
     sub: `From ${site.pricing.bookkeepingFromLabel}. Package names and limits below are placeholders pending confirmation.`,
-    // Only $3.99 is a confirmed figure. Everything marked [CONFIRM] is not.
+    // Only $399 is a confirmed figure. Everything marked [CONFIRM] is not.
     columns: ['[PACKAGE 1]', '[PACKAGE 2]', '[PACKAGE 3]'],
     priceRow: [site.pricing.bookkeepingFromLabel, '[PRICE] per month', '[PRICE] per month'],
     rows: [

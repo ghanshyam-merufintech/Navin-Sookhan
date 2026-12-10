@@ -108,8 +108,8 @@ export const site = {
   },
 
   pricing: {
-    bookkeepingFrom: '$3.99',
-    bookkeepingFromLabel: '$3.99 per month',
+    bookkeepingFrom: '$399',
+    bookkeepingFromLabel: '$399 per month',
     softwarePlanName: 'HelloBooks.ai Pro',
     softwarePrice: '$99',
     softwarePriceLabel: '$99 per month',

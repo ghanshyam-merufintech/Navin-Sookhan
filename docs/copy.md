@@ -55,7 +55,7 @@ Anything in [SQUARE BRACKETS] is an unconfirmed placeholder. It renders highligh
 | --- | --- |
 | URL | `/` |
 | Title (50 chars) | Bookkeeping, Accounting & Advisory | Navin Sookhan |
-| Meta description (152 chars) | Bookkeeping, accounting, financial advisory and your own accounting software in one place. Bookkeeping from $3.99 per month. Pro software $99 per month. |
+| Meta description (151 chars) | Bookkeeping, accounting, financial advisory and your own accounting software in one place. Bookkeeping from $399 per month. Pro software $99 per month. |
 | Target keywords | bookkeeping services; outsourced bookkeeping; accounting software for small business; financial advisory for small business |
 
 ### Hero
@@ -64,7 +64,7 @@ Anything in [SQUARE BRACKETS] is an unconfirmed placeholder. It renders highligh
 - Sub-headline: Bookkeeping, accounting, financial advisory and your own accounting software, all under one roof.
 - Primary CTA: "Sign Up for Accounting Software" → [SIGN_UP_URL] (sign-up link, not a trial)
 - Secondary CTA: "Book a Consultation" → /contact/
-- Note under CTAs: HelloBooks.ai Pro is $99 per month. Bookkeeping packages start from $3.99 per month.
+- Note under CTAs: HelloBooks.ai Pro is $99 per month. Bookkeeping packages start from $399 per month.
 
 ### Trust strip
 
@@ -98,7 +98,7 @@ Splitting finance across a bookkeeper, an accountant, an adviser and a software 
 
 Services and software are priced separately. Taking one does not commit you to the other.
 
-**Bookkeeping** — from $3.99 per month. Categorization, reconciliation, payables and receivables, on a weekly rhythm. Final package depends on transaction volume and connected accounts. CTA: "See bookkeeping packages" → /pricing/
+**Bookkeeping** — from $399 per month. Categorization, reconciliation, payables and receivables, on a weekly rhythm. Final package depends on transaction volume and connected accounts. CTA: "See bookkeeping packages" → /pricing/
 
 **HelloBooks.ai Pro** — $99 per month. One plan, with all Pro features included. Your own accounting software under our banner, powered by HelloBooks.ai. CTA: "Sign Up" → [SIGN_UP_URL]
 
@@ -168,7 +168,7 @@ Each service below works on its own. Together they remove the handovers: the boo
 | --- | --- |
 | URL | `/services/bookkeeping/` |
 | Title (47 chars) | Outsourced Bookkeeping Services | Navin Sookhan |
-| Meta description (143 chars) | Outsourced bookkeeping: weekly categorization, bank reconciliation, payables and receivables, and a clean general ledger. From $3.99 per month. |
+| Meta description (142 chars) | Outsourced bookkeeping: weekly categorization, bank reconciliation, payables and receivables, and a clean general ledger. From $399 per month. |
 | Target keywords | bookkeeping services; outsourced bookkeeping; bank reconciliation services; accounts payable processing |
 
 - H1: Bookkeeping services
@@ -201,7 +201,7 @@ Owner-managed businesses that have outgrown doing the books themselves but do no
 
 ### Pricing
 
-Bookkeeping packages start from $3.99 per month. Final package scope depends on your monthly transaction volume and the number of connected accounts. We confirm scope and price in writing before any work starts.
+Bookkeeping packages start from $399 per month. Final package scope depends on your monthly transaction volume and the number of connected accounts. We confirm scope and price in writing before any work starts.
 
 ### Daily work updates
 
@@ -463,7 +463,7 @@ Migration from a common ledger is normally straightforward: chart of accounts, o
 | --- | --- |
 | URL | `/pricing/` |
 | Title (37 chars) | Pricing: Bookkeeping & Software Plans |
-| Meta description (151 chars) | Bookkeeping packages from $3.99 per month. HelloBooks.ai Pro at $99 per month with all Pro features. Advisory and management reporting quoted to scope. |
+| Meta description (150 chars) | Bookkeeping packages from $399 per month. HelloBooks.ai Pro at $99 per month with all Pro features. Advisory and management reporting quoted to scope. |
 | Target keywords | bookkeeping pricing; accounting software pricing; outsourced bookkeeping cost |
 
 - H1: Pricing
@@ -473,11 +473,11 @@ Bookkeeping is packaged by transaction volume. The software is a single plan at 
 
 ### 1. Bookkeeping packages
 
-From $3.99 per month. Package names and limits below are placeholders pending confirmation.
+From $399 per month. Package names and limits below are placeholders pending confirmation.
 
 | What is included | [PACKAGE 1] | [PACKAGE 2] | [PACKAGE 3] |
 | --- | --- | --- | --- |
-| **Price** | $3.99 per month | [PRICE] per month | [PRICE] per month |
+| **Price** | $399 per month | [PRICE] per month | [PRICE] per month |
 | Monthly transaction limit | [CONFIRM] | [CONFIRM] | [CONFIRM] |
 | Connected accounts | [CONFIRM] | [CONFIRM] | [CONFIRM] |
 | Transaction categorization | Weekly | Weekly | Daily |
